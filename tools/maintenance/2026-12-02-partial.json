@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "complete": false,
+  "newCalls": 0,
+  "modifiedCalls": 0,
+  "newEvents": 0,
+  "modifiedEvents": 0,
+  "publicDataChanged": false,
+  "sources": [
+    "https://bgazrt.hu/tamogatasok/",
+    "https://bgazrt.hu/megjelent-a-2027-evi-egyhazi-taborok-es-egyeb-kozossegi-celu-programok-tamogatasi-felhivasa/",
+    "https://zmina.eu/en/calls/zmina-resilience-cocreation-2",
+    "https://craft-tour.eu/open-call/"
+  ],
+  "findings": [
+    "BGA church camps call restricted to Hungarian legal entities and deadline already passed; excluded from new candidates.",
+    "No fully validated new eligible call or event published."
+  ],
+  "limitations": [
+    "Full record-by-record source validation incomplete.",
+    "Browser and mobile verification not performed."
+  ],
+  "deployment": "No public data changes; report only."
+}
