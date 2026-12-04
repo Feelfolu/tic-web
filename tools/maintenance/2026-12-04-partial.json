@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "complete": false,
+  "newCalls": 0,
+  "modifiedCalls": 0,
+  "newEvents": 0,
+  "modifiedEvents": 0,
+  "publicDataChanged": false,
+  "sources": [
+    "https://zmina.eu/en/calls/zmina-resilience-cocreation-2",
+    "https://craft-tour.eu/open-call/",
+    "https://bgazrt.hu/tamogatasok/kulhoni-tamogatasok/kulhoni-tamogatasok-2026/"
+  ],
+  "findings": [
+    "ZMINA deadline confirmed for today, 4 December 2026 23:59 Kyiv time (same Romanian local time).",
+    "CRAFT-TOUR remains postponed without replacement date.",
+    "BGA discovery returned old 2026 edition with 2025 submission dates; not a new 2027 call.",
+    "No new opportunity fully validated."
+  ],
+  "limitations": [
+    "Full record-by-record verification incomplete.",
+    "Live browser and mobile tests not performed."
+  ],
+  "deployment": "No public data changed; report-only commit."
+}
