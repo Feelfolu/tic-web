@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "complete": false,
+  "newCalls": 0,
+  "modifiedCalls": 1,
+  "newEvents": 0,
+  "modifiedEvents": 0,
+  "changes": {
+    "craft-tour-open-call": "Restored open without invented deadline per official FAQ updated December 1; previous deadline archived."
+  },
+  "sources": [
+    "https://craft-tour.eu/open-call/",
+    "https://zmina.eu/en/calls/zmina-resilience-cocreation-2",
+    "https://culture.ec.europa.eu/es/whats-new/news/creative-europe-is-looking-for-a-consortium-of-organisations-to-implement-the-new-eu-prize-for-the-performing-arts"
+  ],
+  "reviewCandidates": [
+    {
+      "id": "eu-performing-arts-prize-2027",
+      "deadline": "2027-03-02T17:00:00+01:00",
+      "note": "Official Commission announcement found. Detailed consortium and cofinancing requirements require validation before publication."
+    }
+  ],
+  "checks": [
+    "node tools/check_calendar.cjs passed",
+    "git diff --check passed"
+  ],
+  "deployment": "Data committed to main at 2469ad6f465aac4128c2b4124607c7e366abf3b3; live deployment and browser display not yet verified.",
+  "limitations": [
+    "Full record revalidation incomplete",
+    "Live and mobile checks incomplete"
+  ]
+}
