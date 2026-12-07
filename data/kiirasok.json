@@ -231,34 +231,6 @@
       "publication": "verified"
     },
     {
-      "id": "bga-elektronikus-sajto-2026",
-      "status": "open",
-      "deadlines": [
-        "2026-11-06T14:00:00+01:00"
-      ],
-      "langs": [
-        "hu"
-      ],
-      "tags": [
-        "hu",
-        "media"
-      ],
-      "url": "https://bgazrt.hu/2026-evi-hataron-tuli-elektronikus-sajto-tamogatasa-cimu-palyazati-kiiras/",
-      "title": {
-        "hu": "Határon túli elektronikus sajtó támogatása 2026"
-      },
-      "funder": {
-        "hu": "Bethlen Gábor Alapkezelő"
-      },
-      "who": {
-        "hu": "A Kárpát-medencében, Magyarország határain kívül működő, magyar nyelvű vagy magyarul is szerkesztett elektronikus sajtótermékek kiadói, működésre és tényfeltáró, terepmunkán alapuló tartalmakra. Beadás a NIR-rendszerben."
-      },
-      "lastVerifiedAt": "2026-11-11T16:37:03+00:00",
-      "verificationSources": [
-        "https://bgazrt.hu/2026-evi-hataron-tuli-elektronikus-sajto-tamogatasa-cimu-palyazati-kiiras/"
-      ]
-    },
-    {
       "id": "culture-helps-solidarity-collab-2",
       "status": "open",
       "deadlines": [
@@ -853,8 +825,11 @@
     },
     {
       "id": "erasmus-youth-2027",
-      "status": "expected",
-      "until": "2027-03-15",
+      "status": "open",
+      "deadlines": [
+        "2027-02-11T12:00:00+01:00"
+      ],
+      "dateOnly": false,
       "langs": [
         "ro",
         "hu",
@@ -865,11 +840,11 @@
         "youth",
         "mobility"
       ],
-      "url": "https://www.erasmusplus.ro/",
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
       "title": {
-        "hu": "Erasmus+ ifjúsági mobilitás és Európai Szolidaritási Testület",
-        "ro": "Erasmus+ mobilitate tineret și Corpul European de Solidaritate",
-        "en": "Erasmus+ youth mobility and European Solidarity Corps"
+        "hu": "Erasmus+ ifjúsági cserék (KA1), 2027",
+        "ro": "Erasmus+ schimburi de tineri (KA1), 2027",
+        "en": "Erasmus+ youth exchanges (KA1), 2027"
       },
       "funder": {
         "hu": "Európai Bizottság / ANPCDEFP",
@@ -877,21 +852,65 @@
         "en": "European Commission / ANPCDEFP"
       },
       "who": {
-        "hu": "Ifjúsági cserék, ifjúsági munkások mobilitása, fiatalok részvételi projektjei, kulturális tartalommal is.",
-        "ro": "Schimburi de tineri, mobilitatea lucrătorilor de tineret, proiecte de participare a tinerilor, inclusiv cu conținut cultural.",
-        "en": "Youth exchanges, youth worker mobility and youth participation projects, including cultural ones."
+        "hu": "Romániai szervezetek vagy legalább négy fiatalból álló informális csoportok pályázhatnak a román nemzeti irodánál nemzetközi ifjúsági cserékre (13–30 év), kulturális, hagyományőrző tartalommal is. Az első forduló a június 1. és december 31. között induló projektekre vonatkozik; október 5-én újabb forduló.",
+        "ro": "Organizații din România sau grupuri informale de cel puțin patru tineri pot aplica la Agenția Națională pentru schimburi internaționale de tineri (13–30 de ani), inclusiv cu conținut cultural și de patrimoniu. Prima rundă vizează proiecte care încep între 1 iunie și 31 decembrie; a doua rundă: 5 octombrie.",
+        "en": "Romanian organisations or informal groups of at least four young people may apply to the National Agency for international youth exchanges (ages 13–30), including cultural and heritage content. The first round covers projects starting 1 June–31 December; a further round closes on 5 October."
       },
-      "when": {
-        "hu": "Határidő várhatóan 2027 február–márciusában",
-        "ro": "Termen estimat: februarie–martie 2027",
-        "en": "Expected deadline: February–March 2027"
-      },
-      "publication": "review"
+      "lastVerifiedAt": "2026-12-07T09:00:00+00:00",
+      "verificationSources": [
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+        "https://ec.europa.eu/commission/presscorner/detail/en/IP_26_2494"
+      ],
+      "publication": "verified"
     },
     {
       "id": "erasmus-ka210-2027",
-      "status": "expected",
-      "until": "2027-03-15",
+      "status": "open",
+      "deadlines": [
+        "2027-03-09T12:00:00+01:00"
+      ],
+      "dateOnly": false,
+      "langs": [
+        "ro",
+        "hu",
+        "en"
+      ],
+      "tags": [
+        "eu",
+        "education",
+        "intl",
+        "community"
+      ],
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+      "title": {
+        "hu": "Erasmus+ kis léptékű partnerségek (KA210), 2027",
+        "ro": "Erasmus+ parteneriate la scară mică (KA210), 2027",
+        "en": "Erasmus+ small-scale partnerships (KA210), 2027"
+      },
+      "funder": {
+        "hu": "Európai Bizottság / ANPCDEFP",
+        "ro": "Comisia Europeană / ANPCDEFP",
+        "en": "European Commission / ANPCDEFP"
+      },
+      "who": {
+        "hu": "Bármely romániai köz- vagy magánszervezet (egyesület, alapítvány, intézmény, önkormányzat) pályázhat a román nemzeti irodánál, legalább egy másik EU-s vagy társult országbeli partnerrel; felnőttoktatási, ifjúsági, iskolai vagy szakképzési területen, kulturális és közösségi tanulási projektekre is. Átalányösszeg: 30 000 vagy 60 000 euró, 6–24 hónap. Egyes nemzeti irodák október 5-én második fordulót is nyithatnak.",
+        "ro": "Orice organizație publică sau privată din România (asociație, fundație, instituție, autoritate locală) poate aplica la Agenția Națională, cu cel puțin un partener dintr-un alt stat membru UE sau țară asociată; în educația adulților, tineret, educație școlară sau VET, inclusiv proiecte de învățare culturală și comunitară. Sumă forfetară: 30.000 sau 60.000 euro, 6–24 de luni. Unele agenții naționale pot deschide o a doua rundă pe 5 octombrie.",
+        "en": "Any public or private organisation in Romania (association, foundation, institution, local authority) may apply to the National Agency with at least one partner from another EU Member State or associated country, in adult education, youth, school education or VET, including cultural and community learning projects. Lump sum: EUR 30,000 or 60,000; 6–24 months. Some National Agencies may open a second round on 5 October."
+      },
+      "lastVerifiedAt": "2026-12-07T09:00:00+00:00",
+      "verificationSources": [
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+        "https://ec.europa.eu/commission/presscorner/detail/en/IP_26_2494"
+      ],
+      "publication": "verified"
+    },
+    {
+      "id": "erasmus-ka220-2027",
+      "status": "open",
+      "deadlines": [
+        "2027-03-09T12:00:00+01:00"
+      ],
+      "dateOnly": false,
       "langs": [
         "ro",
         "hu",
@@ -902,11 +921,11 @@
         "education",
         "intl"
       ],
-      "url": "https://www.erasmusplus.ro/",
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
       "title": {
-        "hu": "Erasmus+ kis léptékű partnerségek (KA210)",
-        "ro": "Erasmus+ parteneriate la scară mică (KA210)",
-        "en": "Erasmus+ small-scale partnerships (KA210)"
+        "hu": "Erasmus+ együttműködési partnerségek (KA220), 2027",
+        "ro": "Erasmus+ parteneriate de cooperare (KA220), 2027",
+        "en": "Erasmus+ cooperation partnerships (KA220), 2027"
       },
       "funder": {
         "hu": "Európai Bizottság / ANPCDEFP",
@@ -914,16 +933,16 @@
         "en": "European Commission / ANPCDEFP"
       },
       "who": {
-        "hu": "Felnőttoktatási, ifjúsági és iskolai szervezetek közösségi és kulturális tanulási projektjei, nemzetközi partnerrel.",
-        "ro": "Proiecte de învățare comunitară și culturală în educația adulților, tineret și școli, cu parteneri internaționali.",
-        "en": "Community and cultural learning projects in adult education, youth and schools, with international partners."
+        "hu": "Legalább három, három különböző EU-s vagy társult országból származó szervezet partnersége; a pályázó a határidő előtt legalább két éve bejegyzett szervezet, a román nemzeti irodánál nyújtja be. Felnőttoktatási, ifjúsági, iskolai vagy szakképzési projektek, kulturális örökséggel és művészeti neveléssel is. Átalányösszeg: 120 000, 250 000 vagy 400 000 euró.",
+        "ro": "Parteneriat de cel puțin trei organizații din trei state membre UE sau țări asociate diferite; solicitantul trebuie să fie înființat cu cel puțin doi ani înainte de termen și aplică la Agenția Națională din România. Proiecte în educația adulților, tineret, educație școlară sau VET, inclusiv patrimoniu cultural și educație artistică. Sumă forfetară: 120.000, 250.000 sau 400.000 euro.",
+        "en": "A partnership of at least three organisations from three different EU Member States or associated countries; the applicant must have been established at least two years before the deadline and applies to the Romanian National Agency. Adult education, youth, school or VET projects, including cultural heritage and arts education. Lump sum: EUR 120,000, 250,000 or 400,000."
       },
-      "when": {
-        "hu": "Határidő várhatóan 2027. március elején",
-        "ro": "Termen estimat: începutul lunii martie 2027",
-        "en": "Expected deadline: early March 2027"
-      },
-      "publication": "review"
+      "lastVerifiedAt": "2026-12-07T09:00:00+00:00",
+      "verificationSources": [
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+        "https://ec.europa.eu/commission/presscorner/detail/en/IP_26_2494"
+      ],
+      "publication": "verified"
     },
     {
       "id": "afcn-sesiunea-ii-2027",
