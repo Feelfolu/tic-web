@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "complete": false,
+  "newCalls": 0,
+  "modifiedCalls": 0,
+  "newEvents": 0,
+  "modifiedEvents": 0,
+  "sources": [
+    "https://craft-tour.eu/open-call/",
+    "https://culture.ec.europa.eu/es/whats-new/news/creative-europe-is-looking-for-a-consortium-of-organisations-to-implement-the-new-eu-prize-for-the-performing-arts",
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2027-EUPPA"
+  ],
+  "checks": [
+    "node tools/check_calendar.cjs passed",
+    "git diff --check passed",
+    "Live version 4112d63c84ce32c94b4eb5c2ac30333134609f74 deployed 2026-12-07T00:34:02Z confirms previous CRAFT-TOUR data release."
+  ],
+  "reviewCandidates": [
+    {
+      "id": "eu-performing-arts-prize-2027",
+      "note": "Official topic CREA-CULT-2027-EUPPA located, but search retrieval exposed only Topic List, not detailed call conditions; remain unpublished pending consortium and funding validation."
+    }
+  ],
+  "limitations": [
+    "Full record revalidation and new opportunity search incomplete",
+    "Browser/mobile verification incomplete"
+  ],
+  "deployment": "No new public data changes. Previous deployment verified through version endpoint."
+}
