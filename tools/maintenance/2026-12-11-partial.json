@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "complete": false,
+  "newCalls": 1,
+  "modifiedCalls": 0,
+  "newEvents": 0,
+  "modifiedEvents": 0,
+  "sources": [
+    "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf"
+  ],
+  "publishedToRepository": [
+    "crea-cult-2027-euppa"
+  ],
+  "checks": [
+    "node tools/check_calendar.cjs passed",
+    "git diff --check passed"
+  ],
+  "deployment": "main data commit cfbddd5113afe0f1a2e1002dcb21b72c8c6834cf; deployment and live browser rendering not verified. Prior live version 99c1538fbd6a3155a4efc7b5ac60d4427cdbcc71.",
+  "limitations": [
+    "Full existing-record revalidation and broader new-source search incomplete",
+    "Live and mobile checks incomplete"
+  ]
+}
