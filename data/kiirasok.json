@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "note": "Szervezeti kulturális pályázatok. Nyilvános: publication=verified, vagy korábbi nyitott bejegyzés. Várható tételhez openingConfirmed és opensAt kötelező. A dátum nélküli ismétlődés belső review. Elrejtés: határidő +48 óra, archivált adat megtartásával. stages: meghívásos későbbi szakaszok, nem új jelentkezési határidők. Dátum-only értékeknél a helyi nap vége technikai határ, nem hivatalos óra-perc.",
   "tags": {
     "ro": {
@@ -1220,6 +1220,42 @@
       "lastVerifiedAt": "2026-11-16T00:23:34Z",
       "verificationSources": [
         "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/a-hagyomany-es-ismeretatadas-kollegiuma-ismeretterjesztes-es-kornyezetkultura-szakterulet-nyilt-palyazati-felhivasa-4/"
+      ]
+    },
+    {
+      "id": "crea-cult-2027-euppa",
+      "status": "open",
+      "publication": "verified",
+      "deadlines": [
+        "2027-03-02T17:00:00+01:00"
+      ],
+      "langs": [
+        "hu",
+        "ro",
+        "en"
+      ],
+      "tags": [
+        "eu"
+      ],
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf",
+      "title": {
+        "hu": "Az új uniós előadó-művészeti díj megszervezése",
+        "ro": "Organizarea noului premiu UE pentru artele spectacolului",
+        "en": "Organisation of the new EU Prize for Performing Arts"
+      },
+      "funder": {
+        "hu": "EACEA – Creative Europe",
+        "ro": "EACEA – Creative Europe",
+        "en": "EACEA – Creative Europe"
+      },
+      "who": {
+        "hu": "Előadó-művészeti területen működő romániai jogi személyek koordinátorként vagy partnerként, legalább két független szervezet konzorciumában, két jogosult országból. A díj kidolgozása, két díjátadó és európai szakmai kapcsolatok építése. Legfeljebb 1 millió euró; 85% támogatás, legalább 15% egyéb forrás.",
+        "ro": "Entități juridice din România active în artele spectacolului, în rol de coordonator sau partener, într-un consorțiu de minimum două entități independente din două țări eligibile. Conceperea premiului, două ceremonii și cooperare profesională europeană. Maximum 1 milion EUR; finanțare 85%, minimum 15% alte surse.",
+        "en": "Romanian legal entities active in performing arts may coordinate or partner in a consortium of at least two independent entities from two eligible countries. Design the prize, deliver two award ceremonies and foster European professional cooperation. Up to EUR 1 million; 85% funding and at least 15% from other sources."
+      },
+      "lastVerifiedAt": "2026-12-11T00:52:00Z",
+      "verificationSources": [
+        "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf"
       ]
     }
   ]
