@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-14",
+  "complete": false,
+  "newCalls": 0,
+  "modifiedCalls": 0,
+  "newEvents": 0,
+  "modifiedEvents": 0,
+  "sources": [
+    "https://culture.ec.europa.eu/funding/calls",
+    "https://craft-tour.eu/open-call/",
+    "https://www.eacea.ec.europa.eu/news-events/events/online-info-sessions-creative-europe-media-and-cross-sectoral-2027-2026-10-12_en",
+    "https://ec.europa.eu/newsroom/neb/items/970284/en"
+  ],
+  "reviewCandidates": [
+    {
+      "id": "eit-resilience-roadmaps-2027",
+      "deadline": "2027-01-25T17:00:00+01:00",
+      "note": "Official Commission announcement found. Verify full applicant geography and programme conditions; December 15 webinar needs time, language and fee verification before publication."
+    }
+  ],
+  "checks": [
+    "node tools/check_calendar.cjs passed",
+    "git diff --check passed",
+    "Live version 955706047514dbdd7b4aa6cf20b1123401af8e43 deployed 2026-12-11T01:00:03Z confirms previous new call data release."
+  ],
+  "deployment": "No new public data changes. Previous release confirmed by version endpoint.",
+  "limitations": [
+    "Full existing-record revalidation incomplete",
+    "Browser/mobile checks not performed"
+  ]
+}
