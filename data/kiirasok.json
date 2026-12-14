@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "note": "Szervezeti kulturális pályázatok. Nyilvános: publication=verified, vagy korábbi nyitott bejegyzés. Várható tételhez openingConfirmed és opensAt kötelező. A dátum nélküli ismétlődés belső review. Elrejtés: határidő +48 óra, archivált adat megtartásával. stages: meghívásos későbbi szakaszok, nem új jelentkezési határidők. Dátum-only értékeknél a helyi nap vége technikai határ, nem hivatalos óra-perc.",
   "tags": {
     "ro": {
@@ -231,72 +231,6 @@
       "publication": "verified"
     },
     {
-      "id": "bga-elektronikus-sajto-2026",
-      "status": "open",
-      "deadlines": [
-        "2026-11-06T14:00:00+01:00"
-      ],
-      "langs": [
-        "hu"
-      ],
-      "tags": [
-        "hu",
-        "media"
-      ],
-      "url": "https://bgazrt.hu/2026-evi-hataron-tuli-elektronikus-sajto-tamogatasa-cimu-palyazati-kiiras/",
-      "title": {
-        "hu": "Határon túli elektronikus sajtó támogatása 2026"
-      },
-      "funder": {
-        "hu": "Bethlen Gábor Alapkezelő"
-      },
-      "who": {
-        "hu": "A Kárpát-medencében, Magyarország határain kívül működő, magyar nyelvű vagy magyarul is szerkesztett elektronikus sajtótermékek kiadói, működésre és tényfeltáró, terepmunkán alapuló tartalmakra. Beadás a NIR-rendszerben."
-      },
-      "lastVerifiedAt": "2026-11-11T16:37:03+00:00",
-      "verificationSources": [
-        "https://bgazrt.hu/2026-evi-hataron-tuli-elektronikus-sajto-tamogatasa-cimu-palyazati-kiiras/"
-      ]
-    },
-    {
-      "id": "culture-helps-solidarity-collab-2",
-      "status": "open",
-      "deadlines": [
-        "2026-11-10T13:00:00+01:00"
-      ],
-      "langs": [
-        "ro",
-        "hu",
-        "en"
-      ],
-      "tags": [
-        "eu",
-        "intl",
-        "community"
-      ],
-      "url": "https://insha-osvita.org/en/?p=3478",
-      "title": {
-        "hu": "Culture Helps Solidarity – együttműködési támogatás, 2. forduló",
-        "ro": "Culture Helps Solidarity – granturi de colaborare, runda a 2-a",
-        "en": "Culture Helps Solidarity – collaboration grants, round 2"
-      },
-      "funder": {
-        "hu": "European Cultural Foundation, Insha Osvita, zusa, VETERANKA",
-        "ro": "European Cultural Foundation, Insha Osvita, zusa, VETERANKA",
-        "en": "European Cultural Foundation, Insha Osvita, zusa, VETERANKA"
-      },
-      "who": {
-        "hu": "Legalább kéttagú partnerség, amelyben van ukrajnai jogi státuszú és Kreatív Európa-országbeli kulturális vagy civil szervezet; a menekült ukránok kulturális részvételét és befogadását segítő projektek. Legfeljebb 20 000 euró (két partner) vagy 30 000 euró (három vagy több partner).",
-        "ro": "Parteneriate de cel puțin două organizații, cu un partener cu statut juridic în Ucraina și unul dintr-o țară Europa Creativă; proiecte culturale pentru participarea și integrarea ucrainenilor strămutați. Până la 20.000 euro (doi parteneri) sau 30.000 euro (trei sau mai mulți).",
-        "en": "Partnerships of at least two organisations, including one with legal status in Ukraine and one in a Creative Europe country; cultural projects supporting the participation and integration of displaced Ukrainians. Up to EUR 20,000 (two partners) or EUR 30,000 (three or more)."
-      },
-      "lastVerifiedAt": "2026-11-11T16:37:03+00:00",
-      "verificationSources": [
-        "https://insha-osvita.org/en/?p=3478"
-      ],
-      "publication": "verified"
-    },
-    {
       "id": "craft-tour-open-call",
       "status": "open",
       "langs": [
@@ -374,45 +308,6 @@
         "https://ortaklasa.iksv.org/en/call-for-cultural-collaboration/"
       ],
       "timeZone": "Europe/Istanbul",
-      "publication": "verified"
-    },
-    {
-      "id": "rmdsz-nok-mosolygo-karacsony-2026",
-      "status": "open",
-      "deadlines": [
-        "2026-11-13"
-      ],
-      "dateOnly": true,
-      "langs": [
-        "hu",
-        "ro",
-        "en"
-      ],
-      "tags": [
-        "ro",
-        "community"
-      ],
-      "url": "https://nok.rmdsz.ro/palyazati-kiiras-mosolygo-karacsony-es-egyszulosok-karacsonya-2/",
-      "title": {
-        "hu": "Mosolygó Karácsony és Egyszülősök Karácsonya",
-        "ro": "Crăciun cu zâmbete și Crăciun pentru familii monoparentale – Organizația de Femei UDMR",
-        "en": "Smiling Christmas and Christmas for single-parent families – UDMR Women’s Organisation"
-      },
-      "funder": {
-        "hu": "RMDSZ Nőszervezet",
-        "ro": "Organizația de Femei UDMR",
-        "en": "UDMR Women’s Organisation"
-      },
-      "who": {
-        "hu": "Bejegyzett civil szervezetek és alapítványok 2026. december 2–30. között megvalósuló adventi és karácsonyi közösségi programjaira: kézműves foglalkozások, jótékonysági akciók, közösségi estek; külön fókusz az egyszülős családokon. Vissza nem térítendő résztámogatás.",
-        "ro": "ONG-uri și fundații înregistrate, pentru activități comunitare de Advent și Crăciun desfășurate între 2 și 30 decembrie 2026: ateliere de creație, seri comunitare și acțiuni caritabile. Accent pe familiile monoparentale. Sprijin parțial nerambursabil; maximum un proiect pe asociație, cu excepțiile din apel.",
-        "en": "Registered NGOs and foundations organising community Advent and Christmas activities on 2–30 December 2026: craft workshops, community evenings and charitable activities, with particular attention to single-parent families. Partial grant support; one project per association, subject to the exceptions in the call."
-      },
-      "lastVerifiedAt": "2026-11-11T16:37:03+00:00",
-      "verificationSources": [
-        "https://nok.rmdsz.ro/palyazati-kiiras-mosolygo-karacsony-es-egyszulosok-karacsonya-2/"
-      ],
-      "timeZone": "Europe/Bucharest",
       "publication": "verified"
     },
     {
@@ -853,8 +748,11 @@
     },
     {
       "id": "erasmus-youth-2027",
-      "status": "expected",
-      "until": "2027-03-15",
+      "status": "open",
+      "deadlines": [
+        "2027-02-11T12:00:00+01:00"
+      ],
+      "dateOnly": false,
       "langs": [
         "ro",
         "hu",
@@ -865,11 +763,11 @@
         "youth",
         "mobility"
       ],
-      "url": "https://www.erasmusplus.ro/",
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
       "title": {
-        "hu": "Erasmus+ ifjúsági mobilitás és Európai Szolidaritási Testület",
-        "ro": "Erasmus+ mobilitate tineret și Corpul European de Solidaritate",
-        "en": "Erasmus+ youth mobility and European Solidarity Corps"
+        "hu": "Erasmus+ ifjúsági cserék (KA1), 2027",
+        "ro": "Erasmus+ schimburi de tineri (KA1), 2027",
+        "en": "Erasmus+ youth exchanges (KA1), 2027"
       },
       "funder": {
         "hu": "Európai Bizottság / ANPCDEFP",
@@ -877,21 +775,63 @@
         "en": "European Commission / ANPCDEFP"
       },
       "who": {
-        "hu": "Ifjúsági cserék, ifjúsági munkások mobilitása, fiatalok részvételi projektjei, kulturális tartalommal is.",
-        "ro": "Schimburi de tineri, mobilitatea lucrătorilor de tineret, proiecte de participare a tinerilor, inclusiv cu conținut cultural.",
-        "en": "Youth exchanges, youth worker mobility and youth participation projects, including cultural ones."
+        "hu": "Romániai szervezetek vagy legalább négy fiatalból álló informális csoportok pályázhatnak a román nemzeti irodánál nemzetközi ifjúsági cserékre (13–30 év), kulturális, hagyományőrző tartalommal is. Az első forduló a június 1. és december 31. között induló projektekre vonatkozik; október 5-én újabb forduló.",
+        "ro": "Organizații din România sau grupuri informale de cel puțin patru tineri pot aplica la Agenția Națională pentru schimburi internaționale de tineri (13–30 de ani), inclusiv cu conținut cultural și de patrimoniu. Prima rundă vizează proiecte care încep între 1 iunie și 31 decembrie; a doua rundă: 5 octombrie.",
+        "en": "Romanian organisations or informal groups of at least four young people may apply to the National Agency for international youth exchanges (ages 13–30), including cultural and heritage content. The first round covers projects starting 1 June–31 December; a further round closes on 5 October."
       },
-      "when": {
-        "hu": "Határidő várhatóan 2027 február–márciusában",
-        "ro": "Termen estimat: februarie–martie 2027",
-        "en": "Expected deadline: February–March 2027"
-      },
-      "publication": "review"
+      "lastVerifiedAt": "2026-12-07T09:00:00+00:00",
+      "verificationSources": [
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges"
+      ],
+      "publication": "verified"
     },
     {
       "id": "erasmus-ka210-2027",
-      "status": "expected",
-      "until": "2027-03-15",
+      "status": "open",
+      "deadlines": [
+        "2027-03-09T12:00:00+01:00"
+      ],
+      "dateOnly": false,
+      "langs": [
+        "ro",
+        "hu",
+        "en"
+      ],
+      "tags": [
+        "eu",
+        "education",
+        "intl",
+        "community"
+      ],
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+      "title": {
+        "hu": "Erasmus+ kis léptékű partnerségek (KA210), 2027",
+        "ro": "Erasmus+ parteneriate la scară mică (KA210), 2027",
+        "en": "Erasmus+ small-scale partnerships (KA210), 2027"
+      },
+      "funder": {
+        "hu": "Európai Bizottság / ANPCDEFP",
+        "ro": "Comisia Europeană / ANPCDEFP",
+        "en": "European Commission / ANPCDEFP"
+      },
+      "who": {
+        "hu": "Bármely romániai köz- vagy magánszervezet (egyesület, alapítvány, intézmény, önkormányzat) pályázhat a román nemzeti irodánál, legalább egy másik EU-s vagy társult országbeli partnerrel; felnőttoktatási, ifjúsági, iskolai vagy szakképzési területen, kulturális és közösségi tanulási projektekre is. Átalányösszeg: 30 000 vagy 60 000 euró, 6–24 hónap. Egyes nemzeti irodák október 5-én második fordulót is nyithatnak.",
+        "ro": "Orice organizație publică sau privată din România (asociație, fundație, instituție, autoritate locală) poate aplica la Agenția Națională, cu cel puțin un partener dintr-un alt stat membru UE sau țară asociată; în educația adulților, tineret, educație școlară sau VET, inclusiv proiecte de învățare culturală și comunitară. Sumă forfetară: 30.000 sau 60.000 euro, 6–24 de luni. Unele agenții naționale pot deschide o a doua rundă pe 5 octombrie.",
+        "en": "Any public or private organisation in Romania (association, foundation, institution, local authority) may apply to the National Agency with at least one partner from another EU Member State or associated country, in adult education, youth, school education or VET, including cultural and community learning projects. Lump sum: EUR 30,000 or 60,000; 6–24 months. Some National Agencies may open a second round on 5 October."
+      },
+      "lastVerifiedAt": "2026-12-14T09:00:00+00:00",
+      "verificationSources": [
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships"
+      ],
+      "publication": "verified"
+    },
+    {
+      "id": "erasmus-ka220-2027",
+      "status": "open",
+      "deadlines": [
+        "2027-03-09T12:00:00+01:00"
+      ],
+      "dateOnly": false,
       "langs": [
         "ro",
         "hu",
@@ -902,11 +842,11 @@
         "education",
         "intl"
       ],
-      "url": "https://www.erasmusplus.ro/",
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
       "title": {
-        "hu": "Erasmus+ kis léptékű partnerségek (KA210)",
-        "ro": "Erasmus+ parteneriate la scară mică (KA210)",
-        "en": "Erasmus+ small-scale partnerships (KA210)"
+        "hu": "Erasmus+ együttműködési partnerségek (KA220), 2027",
+        "ro": "Erasmus+ parteneriate de cooperare (KA220), 2027",
+        "en": "Erasmus+ cooperation partnerships (KA220), 2027"
       },
       "funder": {
         "hu": "Európai Bizottság / ANPCDEFP",
@@ -914,16 +854,15 @@
         "en": "European Commission / ANPCDEFP"
       },
       "who": {
-        "hu": "Felnőttoktatási, ifjúsági és iskolai szervezetek közösségi és kulturális tanulási projektjei, nemzetközi partnerrel.",
-        "ro": "Proiecte de învățare comunitară și culturală în educația adulților, tineret și școli, cu parteneri internaționali.",
-        "en": "Community and cultural learning projects in adult education, youth and schools, with international partners."
+        "hu": "Legalább három, három különböző EU-s vagy társult országból származó szervezet partnersége; a pályázó a határidő előtt legalább két éve bejegyzett szervezet, a román nemzeti irodánál nyújtja be. Felnőttoktatási, ifjúsági, iskolai vagy szakképzési projektek, kulturális örökséggel és művészeti neveléssel is. Átalányösszeg: 120 000, 250 000 vagy 400 000 euró.",
+        "ro": "Parteneriat de cel puțin trei organizații din trei state membre UE sau țări asociate diferite; solicitantul trebuie să fie înființat cu cel puțin doi ani înainte de termen și aplică la Agenția Națională din România. Proiecte în educația adulților, tineret, educație școlară sau VET, inclusiv patrimoniu cultural și educație artistică. Sumă forfetară: 120.000, 250.000 sau 400.000 euro.",
+        "en": "A partnership of at least three organisations from three different EU Member States or associated countries; the applicant must have been established at least two years before the deadline and applies to the Romanian National Agency. Adult education, youth, school or VET projects, including cultural heritage and arts education. Lump sum: EUR 120,000, 250,000 or 400,000."
       },
-      "when": {
-        "hu": "Határidő várhatóan 2027. március elején",
-        "ro": "Termen estimat: începutul lunii martie 2027",
-        "en": "Expected deadline: early March 2027"
-      },
-      "publication": "review"
+      "lastVerifiedAt": "2026-12-07T09:00:00+00:00",
+      "verificationSources": [
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships"
+      ],
+      "publication": "verified"
     },
     {
       "id": "afcn-sesiunea-ii-2027",
@@ -1256,6 +1195,82 @@
       "lastVerifiedAt": "2026-12-11T00:52:00Z",
       "verificationSources": [
         "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf"
+      ]
+    },
+    {
+      "id": "eit-cc-resilience-roadmaps-2027",
+      "status": "open",
+      "publication": "verified",
+      "deadlines": [
+        "2027-01-25T17:00:00+01:00"
+      ],
+      "langs": [
+        "ro",
+        "hu",
+        "en"
+      ],
+      "tags": [
+        "eu",
+        "community",
+        "intl"
+      ],
+      "url": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+      "title": {
+        "hu": "Resilience Roadmaps – kulturális kísérleti projektek közösségekkel és önkormányzatokkal",
+        "ro": "Resilience Roadmaps – proiecte-pilot culturale cu comunități și autorități publice",
+        "en": "Resilience Roadmaps – cultural pilot projects with communities and public authorities"
+      },
+      "funder": {
+        "hu": "EIT Culture & Creativity",
+        "ro": "EIT Culture & Creativity",
+        "en": "EIT Culture & Creativity"
+      },
+      "who": {
+        "hu": "Két–négy független jogi személyből álló konzorcium, amelyet kulturális vagy kreatív szervezet vezet, és amelyben legalább egy hatóság (helyi, megyei vagy országos önkormányzat, közjogi szerv) is részt vesz; romániai szervezetek is pályázhatnak. Három téma: nemzedékek közötti méltányosság, klímaigazságosság, közösségi összetartozás. Projektenként legfeljebb 127 500 euró, akár 100%-os támogatás, 18 hónap (tervezett kezdés: 2027. június 1.).",
+        "ro": "Consorții de două până la patru entități juridice independente, coordonate de o organizație culturală sau creativă și incluzând cel puțin o autoritate publică (locală, județeană sau națională, ori organism de drept public); organizațiile din România sunt eligibile. Trei direcții: echitate între generații, justiție climatică, coeziune comunitară. Maximum 127.500 euro pe proiect, finanțare de până la 100%, 18 luni (începere estimată: 1 iunie 2027).",
+        "en": "Consortia of two to four independent legal entities, led by a cultural or creative organisation and including at least one public authority (local, regional or national, or a body governed by public law); Romanian organisations are eligible. Three strands: intergenerational fairness, climate justice, community cohesion. Up to EUR 127,500 per project, up to 100% funding, 18 months (tentative start 1 June 2027)."
+      },
+      "lastVerifiedAt": "2026-12-14T09:00:00+00:00",
+      "verificationSources": [
+        "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+        "https://eit-culture-creativity.eu/sites/default/files/2026-11/EITCC_Resilience_Roadmaps_Call_25112026_To%20be%20published.pdf"
+      ]
+    },
+    {
+      "id": "crea-media-2027-audfilmedu",
+      "status": "open",
+      "publication": "verified",
+      "deadlines": [
+        "2027-03-02T17:00:00+01:00"
+      ],
+      "langs": [
+        "ro",
+        "hu",
+        "en"
+      ],
+      "tags": [
+        "eu",
+        "education"
+      ],
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-media-2027-audfilmedu_en.pdf",
+      "title": {
+        "hu": "Közönségfejlesztés és filmes nevelés (Kreatív Európa MEDIA), 2027",
+        "ro": "Dezvoltarea publicului și educație cinematografică (Europa Creativă MEDIA), 2027",
+        "en": "Audience development and film education (Creative Europe MEDIA), 2027"
+      },
+      "funder": {
+        "hu": "EACEA – Creative Europe",
+        "ro": "EACEA – Creative Europe",
+        "en": "EACEA – Creative Europe"
+      },
+      "who": {
+        "hu": "Romániai köz- vagy magánjogi szervezetek (pl. filmklubok, fesztiválok, mozik, oktatási és kulturális szervezetek) önállóan vagy legalább kéttagú konzorciumban; magánszemély nem, egyéni vállalkozó igen. Európai, köztük archív filmek népszerűsítése és a közönség, különösen a fiatalok bevonása. A teljes keret 7 millió euró, a támogatás 70%, a projekt általában 24–36 hónap.",
+        "ro": "Entități juridice publice sau private din România (de ex. cluburi de film, festivaluri, cinematografe, organizații educaționale și culturale), individual sau în consorțiu de minimum două; persoanele fizice nu sunt eligibile, cu excepția PFA/întreprinderilor individuale. Promovarea operelor audiovizuale europene, inclusiv de patrimoniu, și implicarea publicului, mai ales a tinerilor. Buget total 7 milioane euro, finanțare 70%, durată de regulă 24–36 de luni.",
+        "en": "Public or private legal entities in Romania (e.g. film clubs, festivals, cinemas, educational and cultural organisations), alone or in a consortium of at least two; natural persons are not eligible except sole traders. Promoting European audiovisual works, including heritage works, and engaging audiences, especially young people. Total budget EUR 7 million, 70% funding, projects normally 24–36 months."
+      },
+      "lastVerifiedAt": "2026-12-14T09:00:00+00:00",
+      "verificationSources": [
+        "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-media-2027-audfilmedu_en.pdf"
       ]
     }
   ]
