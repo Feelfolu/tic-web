@@ -27,6 +27,41 @@ img{max-width:100%}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
 <link rel="stylesheet" href="assets/site.css?v=52c70ff679ee">
+<link rel="canonical" href="https://transylvanianinstitute.ro/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://transylvanianinstitute.ro/#organization",
+      "name": "Transylvanian Institute for Culture",
+      "alternateName": "TIC",
+      "url": "https://transylvanianinstitute.ro/",
+      "email": "office@transylvanianinstitute.ro",
+      "telephone": "+40742975252",
+      "sameAs": [
+        "https://www.facebook.com/transylvanianinstitute"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://transylvanianinstitute.ro/#website",
+      "url": "https://transylvanianinstitute.ro/",
+      "name": "Transylvanian Institute for Culture",
+      "publisher": {
+        "@id": "https://transylvanianinstitute.ro/#organization"
+      },
+      "inLanguage": [
+        "ro",
+        "hu",
+        "en"
+      ]
+    }
+  ]
+}
+</script>
+<style>.hero .tic-main-heading{font-size:clamp(2.2rem,5.4vw,3.6rem);margin-block:18px 22px;color:var(--ink);line-height:1.08}</style>
 </head>
 <body>
 
@@ -57,7 +92,7 @@ img{max-width:100%}
     </nav>
     <div class="hero">
       <div class="eyebrow">Pályázatírás · Projektfejlesztés · Tanácsadás · Saját projektek</div>
-      <h1>Kulturális pályázatok, az ötlettől az elszámolásig</h1>
+      <h2 class="tic-main-heading">Kulturális pályázatok, az ötlettől az elszámolásig</h2>
       <p>Egyesületeknek, néptáncegyütteseknek, intézményeknek és önkormányzatoknak segítünk abban, hogy a jó projektötletből beadható, megvalósítható és elszámolható pályázat legyen.</p>
       <div class="cta">
         <a class="btn btn-main" href="#kapcsolat">Első egyeztetés kérése</a>
@@ -268,7 +303,7 @@ img{max-width:100%}
     </nav>
     <div class="hero">
       <div class="eyebrow">Scriere de proiecte · Dezvoltare · Consultanță · Proiecte proprii</div>
-      <h1>Proiecte culturale, de la idee la decontare</h1>
+      <h1 class="tic-main-heading">Proiecte culturale, de la idee la decontare</h1>
       <p>Sprijinim asociații, ansambluri folclorice, instituții și autorități locale pentru ca o idee bună să devină un dosar eligibil, realizabil și corect decontat.</p>
       <div class="cta">
         <a class="btn btn-main" href="#contact">Solicitați o primă discuție</a>
@@ -479,7 +514,7 @@ img{max-width:100%}
     </nav>
     <div class="hero">
       <div class="eyebrow">Grant writing · Project development · Consultancy · Own projects</div>
-      <h1>Cultural grants, from first idea to final report</h1>
+      <h2 class="tic-main-heading">Cultural grants, from first idea to final report</h2>
       <p>We help associations, folk ensembles, institutions and local authorities turn a good idea into an application that is eligible, workable and properly accounted for.</p>
       <div class="cta">
         <a class="btn btn-main" href="#contact-en">Request a first consultation</a>
@@ -661,5 +696,24 @@ img{max-width:100%}
 <script src="assets/site.js" defer></script>
 <script src="assets/kiirasok.js?v=bebb4656d6b8" defer></script>
 
+<script>
+(function(){
+  var headings = Array.from(document.querySelectorAll('.tic-main-heading'));
+  function sync(){
+    headings = headings.map(function(el){
+      var block = el.closest('[data-lang]');
+      var tag = block && !block.hidden ? 'h1' : 'h2';
+      if(el.localName === tag) return el;
+      var next = document.createElement(tag);
+      Array.from(el.attributes).forEach(function(a){next.setAttribute(a.name,a.value);});
+      while(el.firstChild) next.appendChild(el.firstChild);
+      el.replaceWith(next); return next;
+    });
+  }
+  var observer = new MutationObserver(sync);
+  headings.forEach(function(el){observer.observe(el.closest('[data-lang]'),{attributes:true,attributeFilter:['hidden']});});
+  sync();
+})();
+</script>
 </body>
 </html>
