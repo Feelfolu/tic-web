@@ -26,6 +26,9 @@ img{max-width:100%}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
 <link rel="stylesheet" href="assets/site.css?v=52c70ff679ee">
 <style>.brand-mark,.footer-mark{width:auto}.cal-note a{color:var(--brick)}</style>
+<meta property="og:image" content="https://transylvanianinstitute.ro/assets/og-default.png">
+<link rel="canonical" href="https://transylvanianinstitute.ro/events.html">
+<style>.hero .tic-main-heading{font-size:clamp(2.2rem,5.4vw,3.6rem);margin-block:18px 22px;color:var(--ink);line-height:1.08}.hero-sm .tic-main-heading{font-size:clamp(2rem,4.6vw,3rem)}</style>
 </head>
 <body>
 <!-- ======================= MAGYAR ======================= -->
@@ -54,7 +57,7 @@ img{max-width:100%}
     </nav>
     <div class="hero hero-sm">
       <div class="eyebrow">Képzések és webináriumok</div>
-      <h1>Tanulni a következő pályázat előtt</h1>
+      <h2 class="tic-main-heading">Tanulni a következő pályázat előtt</h2>
       <p>Webináriumok, képzések és kiírói tájékoztatók kulturális szervezeteknek, időrendben. Az elmúlt események maguktól lekerülnek a listáról. Minden eseményt megoszthat a csapatával vagy a partnereivel.</p>
     </div>
   </div>
@@ -109,7 +112,7 @@ img{max-width:100%}
     </nav>
     <div class="hero hero-sm">
       <div class="eyebrow">Formări și webinarii</div>
-      <h1>Învățați înainte de următoarea cerere de finanțare</h1>
+      <h1 class="tic-main-heading">Învățați înainte de următoarea cerere de finanțare</h1>
       <p>Webinarii, formări și sesiuni de informare ale finanțatorilor pentru organizațiile culturale, în ordine cronologică. Evenimentele trecute dispar automat din listă. Fiecare eveniment poate fi distribuit echipei sau partenerilor.</p>
     </div>
   </div>
@@ -164,7 +167,7 @@ img{max-width:100%}
     </nav>
     <div class="hero hero-sm">
       <div class="eyebrow">Training and webinars</div>
-      <h1>Learn before your next application</h1>
+      <h2 class="tic-main-heading">Learn before your next application</h2>
       <p>Webinars, training and funder info sessions for cultural organisations, in date order. Past events drop off the list automatically. Every event can be shared with your team or partners.</p>
     </div>
   </div>
@@ -190,5 +193,24 @@ img{max-width:100%}
 <script src="assets/share.js" defer></script>
 <script src="assets/site.js" defer></script>
 <script src="assets/esemenyek.js?v=c1cd8b69f620" defer></script>
+<script>
+(function(){
+  var headings = Array.from(document.querySelectorAll('.tic-main-heading'));
+  function sync(){
+    headings = headings.map(function(el){
+      var block = el.closest('[data-lang]');
+      var tag = block && !block.hidden ? 'h1' : 'h2';
+      if(el.localName === tag) return el;
+      var next = document.createElement(tag);
+      Array.from(el.attributes).forEach(function(a){next.setAttribute(a.name,a.value);});
+      while(el.firstChild) next.appendChild(el.firstChild);
+      el.replaceWith(next); return next;
+    });
+  }
+  var observer = new MutationObserver(sync);
+  headings.forEach(function(el){observer.observe(el.closest('[data-lang]'),{attributes:true,attributeFilter:['hidden']});});
+  sync();
+})();
+</script>
 </body>
 </html>
