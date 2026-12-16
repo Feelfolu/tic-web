@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-16",
+  "complete": false,
+  "newCalls": 0,
+  "modifiedCalls": 0,
+  "newEvents": 0,
+  "modifiedEvents": 0,
+  "sources": [
+    "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+    "https://eit-culture-creativity.eu/sites/default/files/2026-11/EITCC_Resilience_Roadmaps_Call_25112026_To%20be%20published.pdf"
+  ],
+  "findings": [
+    "Official Resilience Roadmaps 88-page guidelines retrieved; eligibility review not completed; remains unpublished.",
+    "December 15 webinar is past; not added as upcoming event."
+  ],
+  "accessErrors": [
+    "git fetch failed: SSL certificate problem, self-signed certificate in certificate chain. Certificate verification was not disabled. GitHub connector read/write remains available."
+  ],
+  "checks": [
+    "Existing local calendar regression tests passed, but checkout is stale because fetch failed.",
+    "Live version 7ff452d616e7a3bc5e94b55868254ca2471bf1b7 deployed 2026-12-14T01:00:03Z."
+  ],
+  "limitations": [
+    "Current main not tested locally",
+    "Full record verification and browser/mobile checks incomplete"
+  ],
+  "deployment": "No public data changes; report saved through GitHub connector."
+}
