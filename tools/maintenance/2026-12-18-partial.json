@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-18",
+  "complete": false,
+  "newCalls": 0,
+  "modifiedCalls": 0,
+  "newEvents": 0,
+  "modifiedEvents": 0,
+  "sources": [
+    "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+    "https://ortaklasa.iksv.org/en/call-for-cultural-collaboration/",
+    "https://bgazrt.hu/"
+  ],
+  "findings": [
+    "ORTAKLASA official page retains 18 December 2026 deadline; Romanian entities participate as partners with Turkish lead.",
+    "Resilience Roadmaps webinar now has recording, not upcoming registration.",
+    "No fully validated new entry published."
+  ],
+  "checks": [
+    "Current data/kiirasok.json read using GitHub connector, SHA 6796691a5062891af077e84b7ccdc8768f9389d5",
+    "Live version 3d3ca48e98a13282603f9818b593a0e7ce12c3c8 deployed 2026-12-17T20:51:03Z"
+  ],
+  "limitations": [
+    "Full existing-record revalidation incomplete",
+    "Current-main technical and browser/mobile tests not completed"
+  ],
+  "deployment": "No public data modifications; report-only commit."
+}
