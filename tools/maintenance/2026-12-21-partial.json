@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-21",
+  "complete": false,
+  "newCalls": 0,
+  "modifiedCalls": 0,
+  "newEvents": 0,
+  "modifiedEvents": 0,
+  "sources": [
+    "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+    "https://craft-tour.eu/open-call/",
+    "https://www.afcn.ro/afcn/buletin-informativ.html",
+    "https://bgazrt.hu/"
+  ],
+  "checks": [
+    "Current calendar scripts, data and tests downloaded through GitHub connector, bypassing earlier git transport certificate problem without weakening TLS.",
+    "node tools/check_calendar.cjs passed on downloaded current files.",
+    "Live version a64f9ec4191315f4d26fa65498640af15d134490 deployed 2026-12-18T00:51:03Z"
+  ],
+  "findings": [
+    "No fully validated new entry published.",
+    "Resilience Roadmaps still requires completion of detailed review."
+  ],
+  "limitations": [
+    "Full record revalidation and current-time status inventory incomplete",
+    "Browser/mobile checks not performed"
+  ],
+  "deployment": "No public data modifications; report only."
+}
