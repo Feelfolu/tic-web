@@ -15,6 +15,9 @@ Cikkfejléc (a fájl elején, két --- között):
     image: assets/blog/kep.jpg   # nem kötelező; a cikk képe (lista + cikk teteje)
     image_alt: A kép leírása     # nem kötelező, de ajánlott, ha van kép
     og_image: assets/blog/kep-og.jpg   # nem kötelező; Facebook-előnézet (1200×630), alapból az image
+    author: Kovács János  # opcionális szerző
+    lead: Bevezető  # ha hiányzik, a summary jelenik meg
+    translation_key: my-article  # az azonos cikk fordításaiban ugyanaz
     draft: true         # nem kötelező; ha true, nem jelenik meg
     ---
 
@@ -203,6 +206,28 @@ def post_card(p, lang_ui, show_lang=False):
         </article>"""
 
 
+LIST_HEADING_STYLE = """<style>.hero .tic-main-heading{font-size:clamp(2.2rem,5.4vw,3.6rem);margin-block:18px 22px;color:var(--ink);line-height:1.08}.hero-sm .tic-main-heading{font-size:clamp(2rem,4.6vw,3rem)}</style>"""
+LIST_HEADING_SCRIPT = """<script>
+(function(){
+  var headings = Array.from(document.querySelectorAll('.tic-main-heading'));
+  function sync(){
+    headings = headings.map(function(el){
+      var block = el.closest('[data-lang]');
+      var tag = block && !block.hidden ? 'h1' : 'h2';
+      if(el.localName === tag) return el;
+      var next = document.createElement(tag);
+      Array.from(el.attributes).forEach(function(a){next.setAttribute(a.name,a.value);});
+      while(el.firstChild) next.appendChild(el.firstChild);
+      el.replaceWith(next); return next;
+    });
+  }
+  var observer = new MutationObserver(sync);
+  headings.forEach(function(el){observer.observe(el.closest('[data-lang]'),{attributes:true,attributeFilter:['hidden']});});
+  sync();
+})();
+</script>"""
+
+
 def build_list(posts):
     blocks = []
     for lang in LANGS:
@@ -210,9 +235,10 @@ def build_list(posts):
         own = [p for p in posts if p["lang"] == lang]
         switch = "\n".join(
             f'          <button type="button" data-set-lang="{c}" aria-pressed="{"true" if c == lang else "false"}">{c.upper()}</button>' for c in LANGS)
+        heading = "h1" if lang == "ro" else "h2"
         hero = f"""    <div class="hero hero-sm">
       <div class="eyebrow">{e(u['list_eyebrow'])}</div>
-      <h1>{e(u['list_h1'])}</h1>
+      <{heading} class="tic-main-heading">{e(u['list_h1'])}</{heading}>
       <p>{e(u['list_intro'])}</p>
     </div>"""
         body = "\n".join(post_card(p, lang) for p in own) if own else f'        <p class="calls-empty">{e(u["empty"])}</p>'
@@ -233,31 +259,44 @@ def build_list(posts):
 """)
     titles = "".join(f'<meta name="tic-title-{l}" content="{e(UI[l]["title"])}">\n' for l in LANGS)
     page = (head(UI["ro"]["title"], UI["ro"]["desc"], f"{SITE}/blog.html", "ro", extra=titles)
+            .replace("</head>", LIST_HEADING_STYLE + "\n</head>")
             + "<body>\n" + "".join(blocks)
-            + '<script src="/assets/site.js" defer></script>\n</body>\n</html>\n')
+            + '<script src="/assets/site.js" defer></script>\n' + LIST_HEADING_SCRIPT + '\n</body>\n</html>\n')
     open(os.path.join(ROOT, "blog.html"), "w", encoding="utf-8").write(page)
 
 
-def build_post(p):
+def build_post(p, translations):
     lang = p["lang"]
     u = UI[lang]
     url = f"{SITE}/blog/{p['slug']}.html"
+    def lang_url(code):
+        return translations.get(code, f"/blog.html?lang={code}")
+
+    byline = f"      <p><strong>{e(p['author'])}</strong></p>\n" if p.get("author") else ""
+    intro = f"<em>{e(p['lead'])}</em>" if p.get("lead") else e(p["summary"])
     switch = "\n".join(
         (f'          <span class="lang-current" aria-current="true">{c.upper()}</span>' if c == lang else
-         f'          <a href="/blog.html?lang={c}" lang="{c}">{c.upper()}</a>') for c in LANGS)
+         f'          <a href="{lang_url(c)}" lang="{c}">{c.upper()}</a>') for c in LANGS)
     hero = f"""    <div class="hero hero-sm post-hero">
       <div class="eyebrow"><a href="/blog.html?lang={lang}">Blog</a> · <time datetime="{p['date'].isoformat()}">{e(fmt_date(p['date'], lang))}</time></div>
       <h1>{e(p['title'])}</h1>
-      <p>{e(p['summary'])}</p>
+{byline}      <p>{intro}</p>
     </div>"""
     image = None
     if p.get("og_image") or p.get("image"):
         image = abs_url(p.get("og_image") or p["image"])
     figure = ""
     if p.get("image"):
+        size = ""
+        if p.get("image_width") and p.get("image_height"):
+            size = f'width="{int(p["image_width"])}" height="{int(p["image_height"])}" '
         figure = (f'      <figure class="post-figure"><img src="/{e(p["image"].lstrip("/"))}" '
-                  f'alt="{e(p.get("image_alt", ""))}"></figure>\n')
+                  f'{size}alt="{e(p.get("image_alt", ""))}"></figure>\n')
     extra = f'<meta property="article:published_time" content="{p["date"].isoformat()}">\n'
+    if p.get("author"):
+        extra += f'<meta name="author" content="{e(p["author"])}">\n'
+    for code, path in translations.items():
+        extra += f'<link rel="alternate" hreflang="{code}" href="{SITE}{path}">\n'
     share = "https://www.facebook.com/sharer/sharer.php?u=" + url
     page = (head(f"{p['title']} – Transylvanian Institute for Culture", p["summary"], url, lang, "article", image, extra)
             + "<body>\n" + header(lang, "blog.html", switch, hero, q=lang) + f"""
@@ -314,8 +353,15 @@ def main():
         for f in os.listdir(outdir):
             if f.endswith(".html") and f[:-5] not in {p["slug"] for p in live}:
                 os.remove(os.path.join(outdir, f))
+    translations = {}
     for p in live:
-        build_post(p)
+        if p.get("translation_key"):
+            group = translations.setdefault(p["translation_key"], {})
+            if p["lang"] in group:
+                raise SystemExit(f"Azonos nyelvű fordítások: {p['translation_key']}")
+            group[p["lang"]] = f"/blog/{p['slug']}.html"
+    for p in live:
+        build_post(p, translations.get(p.get("translation_key"), {}))
     build_list(live)
     toggle_nav(bool(live))
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
