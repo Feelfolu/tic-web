@@ -162,6 +162,6 @@ Kíváncsi lennék, mi lett abból a huszonnyolc kezdeményezésből. Hány tele
 
 És ha majd megjelenik a 2028-as költségvetés tervezete, abban is megkeresném ezt a bizonyos huszonnyolcast.
 
-Csak akkor már egy oszloppal balrább.
+Csak akkor már egy oszloppal balra.
 
 Ott, ahol most a hármas áll.
