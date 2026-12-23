@@ -1,123 +1,75 @@
 ---
-title: Cu 30% mai mulți bani pentru cultură. Cât vom simți din această creștere în Transilvania?
+title: Bugetul Ministerului Culturii ar crește cu aproape 30%. Cine plătește al doilea concert?
 date: 2026-12-22
 lang: ro
 author: Kovács János
 translation_key: cultura-transilvania-2027
-summary: Ce înseamnă creșterea propusă a bugetului Ministerului Culturii pentru teatrele, muzeele și asociațiile culturale din Transilvania?
-lead: Rareori avem motive de bucurie când vin vești despre bugetul Ministerului Culturii. Luni seară, de la București a venit totuși o veste bună. Am vrut să văd ce se ascunde în spatele celor 30 de procente anunțate. Răsfoind cele 81 de pagini ale anexei la proiectul de buget, m-am oprit însă la un cu totul alt număr. L-am găsit la pagina 36. Douăzeci și opt.
+summary: Ministerul Culturii ar avea aproape 392 de milioane de lei în plus în 2027. Cât ajunge la teatre, la muzee și la asociațiile care duc muzica în școli?
+lead: În septembrie, la o școală din județul Botoșani, copiii au ascultat o vioară Stradivarius veche de aproape trei secole. De când am citit vestea despre creșterea bugetului Ministerului Culturii, mă tot gândesc la o întrebare pe care ar putea să o pună un copil la ieșirea din sală. „Și când mai veniți?”
 image: assets/blog/cultura-2027-transilvania.webp
 image_alt: O fetiță cântă la vioară alături de profesorul ei, pe o scenă din monede de aur. În fundal se vede un sat din Transilvania.
 image_width: 1672
 image_height: 941
 ---
-Acum o lună și jumătate, uniunile de creatori din România [strângeau semnături](/blog/bugetul-culturii-2027-petitie.html) pentru a convinge Guvernul să dubleze bugetul Ministerului Culturii. Scriitori, compozitori, artiști plastici și oameni de teatru au susținut [inițiativa](https://www.anuc.ro/noutati_doc_54_alianta-nationala-a-uniunilor-de-creatori-din-romania-anuc-continua-dialogul-cu-autoritatile-statului-roman-intalnire-la-cotroceni-privind-perspectivele-culturii-din-romania_pg_0.htm). Cereau ca ministerul să primească cel puțin 0,15% din produsul intern brut al țării.
+Pe 18 septembrie, la [Școala Gimnazială nr. 1 din Sulița](https://www.romania-muzical.ro/stire/un-stradivarius-la-sat-incepe-astazi-la-sulia-judeul-botoani/3944511/48/5), s-au auzit lucrări de Mozart, Paganini, Enescu și Ciprian Porumbescu. Violonistul Răzvan Stoica a adus cu el o vioară din 1729. Împreună cu pianista Andreea Stoica, a deschis aici seria de recitaluri [„Un Stradivarius la sat”](https://botosaniexpres.ro/local/festivalul-apolodor-recital-de-muzica-clasica-la-sulita-cu-stradivarius-de-aproape-300-de), o inițiativă a Fundației Culturale Gaudium Animae.
 
-Luni seară, după ședința de guvern, ministra culturii, Ioana Ciocan, a publicat un mesaj din care reieșea că știa foarte bine ce așteptări aveau oamenii de la ea. Nu reușise să obțină dublarea bugetului, dar obținuse [o creștere de aproape 30%](https://agerpres.ro/cultura-media/2026/12/21/ioana-ciocan-bugetul-ministerului-culturii-creste-cu-29-92-banii---investiti-in-programe-nationale--1624602).
+Să ne imaginăm că, după recital, un profesor vrea să ducă aceeași clasă la filarmonică. Găsește un concert potrivit, vorbește cu părinții, obține chiar și intrarea gratuită pentru copii. Dar cu ce îi duce și cu ce îi aduce acasă?
 
-Cu banii în plus, ministerul vrea să pună pe picioare programe naționale de anvergură, care să ajute sectorul cultural să iasă din criză.
+Uneori, ca să umpli două rânduri de scaune la un concert cu intrare liberă, trebuie să găsești bani de autocar.
 
-E o veste care merită atenție la capătul unui an în care am auzit mult mai des de unde trebuie să tăiem decât unde am putea cheltui mai mult.
+## Câți dintre noi ne întoarcem în sala de concert?
 
-Apoi am deschis tabelele.
+Am deschis [Barometrul de consum cultural 2025](https://www.culturadata.ro/wp-content/uploads/02_BCC25_Consumul_cultural_spatiul_public.pdf#page=18) la două grafice pe care merită să le citim împreună.
 
-## Cât înseamnă, de fapt, 30%?
+Dintre cei întrebați, **17%** au spus că merg cel puțin o dată pe an la un concert de muzică simfonică sau veche, la operă ori la balet, în afara festivalurilor. Dacă ne uităm la cei care merg [cel puțin o dată pe lună](https://www.culturadata.ro/wp-content/uploads/02_BCC25_Consumul_cultural_spatiul_public.pdf#page=23), procentul scade la **2%**.
 
-Dacă am împărți în mod egal întregul buget al Ministerului Culturii de anul viitor la [numărul locuitorilor României](https://agerpres.ro/economic/2026/08/28/ins-poplatia-rezidenta-a-romaniei-a-scazut-la-19-041-milioane-de-persoane-la-1-ianuarie-2026--1588592), fiecăruia i-ar reveni în jur de 89 de lei. Dacă facem același calcul cu suma pe care ministerul estimează că o va cheltui anul acesta, ne ies cam 69 de lei.
+Studiul amintește, printre piedici, prețul biletelor, costul drumului și distanța până la instituțiile de cultură. Într-un oraș cu filarmonică poți hotărî după-amiază că vrei să mergi seara la concert. La câteva zeci de kilometri de oraș, s-ar putea ca ultimul autobuz spre casă să plece înainte să înceapă concertul.
 
-**Douăzeci de lei în plus de persoană. Pentru un an întreg.**
+Cu asta în minte am citit proiectul de buget pe 2027.
 
-Din acești bani trebuie să funcționeze o bună parte dintre instituțiile culturale de interes național. Tot de aici se plătesc restaurări de monumente, programe artistice, festivaluri și multe altele.
+## De unde vin cele 30 de procente?
 
-[Până la sfârșitul acestui an, ministerul estimează că va cheltui 1,31 miliarde de lei](https://www.senat.ro/legis/PDF/2026/26L726B327.pdf?nocache=true#page=2). Anul viitor ar avea la dispoziție 1,7 miliarde. Diferența se apropie de 392 de milioane de lei.
+În noiembrie, [uniunile de creatori cereau dublarea bugetului Ministerului Culturii](/blog/bugetul-culturii-2027-petitie.html). Luni seară, după ședința de guvern, ministra culturii, Ioana Ciocan, a anunțat [o creștere de 29,92%](https://agerpres.ro/cultura-media/2026/12/21/ioana-ciocan-bugetul-ministerului-culturii-creste-cu-29-92-banii---investiti-in-programe-nationale--1624602).
 
-Un mic detaliu a trecut însă aproape neobservat în știrile de luni seară.
+În [proiectul aprobat de Guvern pe 21 decembrie](https://www.senat.ro/legis/lista.aspx?an_cls=2026&nr_cls=L726), ministerul are prevăzute pentru anul viitor [plăți de 1,70 miliarde de lei](https://www.senat.ro/legis/PDF/2026/26L726B327.pdf?nocache=true#page=2). Anul acesta estimează că va cheltui 1,31 miliarde. Diferența e de **aproape 392 de milioane de lei**.
 
-Și anul acesta am pornit cu un buget mai mare decât suma pe care, acum, în decembrie, ministerul se așteaptă să o cheltuiască. În [bilanțul publicat în octombrie](https://agerpres.ro/comunicate/2026/10/20/comunicat-de-presa---ministerul-culturii--1604883), ministerul vorbea despre un buget de 1,44 miliarde de lei pentru 2026.
+Contează însă cu ce comparăm. În [bilanțul publicat în octombrie](https://agerpres.ro/comunicate/2026/10/20/comunicat-de-presa---ministerul-culturii--1604883), ministerul indica pentru 2026 un buget de 1,44 miliarde de lei. Față de acea sumă, creșterea e de aproximativ 18%. Cele 30 de procente din anunț pornesc de la cât se estimează că se va cheltui efectiv până la sfârșitul anului.
 
-Dacă luăm această sumă ca punct de plecare, creșterea pentru anul viitor e de **aproximativ 18%**.
+Și atunci de unde vin cele **3,22 miliarde** din [comunicatul Guvernului](https://agerpres.ro/politic/2026/12/21/buget2027-educatia-sanatatea-si-cultura-beneficiaza-de-alocari-cumulate-de-peste-82-miliarde-lei--1624610)?
 
-Ambele calcule sunt corecte. Și merită să le știm pe amândouă.
+Am ajuns la aceeași sumă, prin rotunjire, adunând bugetul ministerului cu [bugetele instituțiilor din subordine](https://www.senat.ro/legis/PDF/2026/26L726B327.pdf?nocache=true#page=21). Calculul acesta numără însă de două ori peste un miliard de lei. Când ministerul virează o sută de lei unui teatru, suma apare la cheltuielile ministerului și la veniturile teatrului. Teatrul are tot o sută de lei de cheltuit.
 
-## Cum s-au făcut din 1,7 miliarde de lei 3,22 miliarde?
+E o posibilă explicație a diferenței. Comunicatul nu detaliază calculul.
 
-Cine a citit luni seară și comunicatul Guvernului ar fi putut crede că, până la urmă, oamenii din cultură au obținut dublarea bugetului.
+## Ce află un director de teatru din anunțul de luni?
 
-În [comunicat](https://agerpres.ro/politic/2026/12/21/buget2027-educatia-sanatatea-si-cultura-beneficiaza-de-alocari-cumulate-de-peste-82-miliarde-lei--1624610), în dreptul Ministerului Culturii, apare suma de **3,22 miliarde de lei**.
+Dacă se uită în [anexa ministerului](https://www.senat.ro/legis/PDF/2026/26L726B327.pdf?nocache=true#page=9), găsește două rânduri alăturate. La muzee, finanțarea de la bugetul de stat urcă de la aproape 185 de milioane de lei la 279 de milioane. La instituțiile publice de spectacole și concerte, de la 597 la 617 milioane.
 
-Cum se explică o diferență atât de mare între două cifre oficiale anunțate în aceeași seară?
+Asta înseamnă aproape 51% în plus pentru muzee și 3,3% pentru instituțiile de spectacole și concerte, într-un an pentru care Guvernul [estimează o inflație medie de 5,4%](https://www.senat.ro/legis/PDF/2026/26L726b988.pdf?nocache=true#page=36).
 
-Să presupunem că ministerul virează o sută de lei unui teatru. În contabilitatea ministerului, suta apare la cheltuieli. În cea a teatrului, la venituri. Dacă adunăm cele două sume, ajungem deja la două sute de lei.
+Dacă teatrul ține de primărie sau de consiliul județean, directorul mai are de deschis un document. În [articolul 6 din proiectul legii bugetului](https://www.senat.ro/legis/PDF/2026/26L726FG.pdf?nocache=true#page=10) apare o cotă de 2% din impozitul pe venit cuvenit bugetelor locale, destinată teatrelor, operelor și filarmonicilor din subordinea autorităților locale din județe.
 
-Teatrul are în continuare o sută de lei de cheltuit.
+Cât își va permite fiecare instituție să cheltuiască pe premiere, concerte educative sau turnee vom afla abia când vom vedea și bugetele locale.
 
-Dacă adunăm bugetul ministerului și [bugetele instituțiilor din subordine](https://www.senat.ro/legis/PDF/2026/26L726B327.pdf?nocache=true#page=21), așa cum apar în anexă, obținem într-adevăr cele 3,22 miliarde de lei din comunicat. Numai că în felul acesta numărăm de două ori peste un miliard de lei pe care ministerul urmează să îi transfere instituțiilor.
+## Patruzeci de festivaluri în plus. În câte localități?
 
-Guvernul nu detaliază în comunicat cum a ajuns la suma finală. Din ce se vede în anexă, aceasta ar putea fi explicația.
+Pe [pagina 36 a anexei](https://www.senat.ro/legis/PDF/2026/26L726B327.pdf?nocache=true#page=36), ministerul își propune să sprijine **170 de festivaluri** anul viitor, față de cele 130 din estimarea pentru 2026. La reviste culturale, cifrele merg în sens invers, de la 37 la 33.
 
-## Muzeele ar putea avea un an bun. Dar teatrele?
+Mi-ar fi plăcut să mai găsesc în tabel o coloană care să ne spună în câte localități ajung spectacolele.
 
-Un director de muzeu și unul de teatru au motive destul de diferite să se bucure când aud de o creștere de 30%.
+Mă gândesc la [Caravana „Shakespeare peste tot”](https://agerpres.ro/cultura-media/2025/09/08/dolj-proiectul-caravana-shakespeare-peste-tot-al-teatrului-national-din-craiova-s-a-incheiat--1482477) a Teatrului Național „Marin Sorescu” din Craiova. În 2025, actorii au jucat în 61 de localități, inclusiv în curți de școală și în cămine culturale. Pentru o comună în care nu există teatru, traseul unei singure trupe poate conta mai mult decât numărul festivalurilor din toată țara.
 
-[Finanțarea de la bugetul de stat pentru muzeele din subordinea ministerului](https://www.senat.ro/legis/PDF/2026/26L726B327.pdf?nocache=true#page=37) ar putea urca de la aproape 185 de milioane de lei anul acesta la 279 de milioane anul viitor. O creștere de peste 50%.
+## Cu ce bani revii la anul?
 
-În dreptul teatrelor, operelor și instituțiilor de concerte, diferența e mai modestă. Celor 597 de milioane de lei din acest an li s-ar adăuga încă 20 de milioane.
+Administrația Fondului Cultural Național (AFCN) a deschis pe 1 septembrie prima sesiune de finanțare pentru 2027, cu un buget de [71 de milioane de lei pentru proiecte culturale](https://agerpres.ro/documentare/2026/08/31/x--1589433). La închiderea înscrierilor, pe 30 septembrie, mai erau aproape trei luni până la anunțul de luni seară.
 
-Înseamnă o creștere de doar 3,3%. Între timp, Guvernul [estimează o inflație medie anuală de 5,4%](https://www.senat.ro/legis/PDF/2026/26L726b988.pdf?nocache=true#page=36).
+Pentru educație prin cultură, AFCN a anunțat o sesiune care ar urma să se deschidă la 1 martie 2027. Câți bani vor ajunge la organizațiile independente din cele 392 de milioane de lei în plus? Proiectul de buget nu ne dă încă un răspuns.
 
-Pentru o premieră ai de construit decoruri, de croit costume, de plătit drepturi de autor. Dacă trupa pleacă în turneu, mai ai de plătit și autocarul.
+În mesajul de luni, Ioana Ciocan a amintit și [o schimbare care ar simplifica finanțarea proiectelor pe mai mulți ani](https://agerpres.ro/cultura-media/2026/12/21/ioana-ciocan-bugetul-ministerului-culturii-creste-cu-29-92-banii---investiti-in-programe-nationale--1624602). Aici văd o miză mare pentru o asociație care lucrează cu școlile. În septembrie, când îi propui unui profesor o serie de întâlniri cu muzicienii, ai vrea să poți trece în calendar și datele din februarie, martie și aprilie.
 
-E foarte posibil ca un teatru să aibă mai mulți bani anul viitor și totuși să ajungă cu mai puține spectacole la sate.
+## Cum stă România în Europa?
 
-Aici intervine un detaliu care ne privește îndeaproape.
-
-În Transilvania, multe teatre, filarmonici, muzee și ansambluri folclorice profesioniste sunt finanțate de consiliile locale sau județene. În multe cazuri, abia la dezbaterea bugetelor locale și județene vom afla mai multe despre ce își vor putea permite anul viitor.
-
-Din cele 30 de procente anunțate la București e greu de ghicit câte premiere va avea o trupă de teatru din Transilvania.
-
-## Ce am găsit la pagina 36
-
-Într-o parte a bugetului ministerului găsești lucruri foarte concrete. De pildă, câte festivaluri, reviste culturale sau alte inițiative ar vrea să sprijine anul viitor.
-
-[Unul dintre rândurile din tabel](https://www.senat.ro/legis/PDF/2026/26L726B327.pdf?nocache=true#page=36) se referă la păstrarea identității etnice, culturale și lingvistice a minorităților naționale.
-
-În 2025, prin acest program au fost sprijinite 17 inițiative.
-
-Anul acesta, potrivit datelor preliminare, trei.
-
-**Pentru anul viitor, ministerul și-a propus să sprijine douăzeci și opt.**
-
-Suma ar crește de la 206.000 de lei anul acesta la două milioane de lei. Aproape de zece ori mai mult.
-
-Cât ar putea ajunge la comunitatea maghiară, ce organizații vor avea acces la bani și cum se vor împărți aceștia, documentul nu ne spune deocamdată. Suma este destinată tuturor minorităților naționale din România.
-
-Pe aceeași pagină mai găsim un detaliu interesant. Numărul festivalurilor sprijinite ar crește de la 130 la 170. În schimb, pentru anul viitor sunt prevăzute 33 de reviste culturale, față de 37 anul acesta.
-
-În redacția unei reviste culturale din Transilvania, bănuiesc că lumea s-ar opri ceva mai mult la rândul acesta.
-
-## Ce le rămâne celor care nu au în spate o instituție?
-
-Pentru o asociație culturală, luna ianuarie începe cu totul altfel decât pentru o instituție de stat.
-
-Se poate întâmpla ca în decembrie să fi jucat în fața câtorva sute de oameni, iar în ianuarie să te întrebi din ce vei plăti contabilul.
-
-Tocmai de aceea, m-ar interesa în mod deosebit cât din banii în plus va ajunge anul viitor la cei care lucrează în sectorul cultural independent.
-
-Administrația Fondului Cultural Național (AFCN) a lansat încă din septembrie prima sesiune de finanțare a proiectelor culturale pentru 2027, [cu un buget de 71 de milioane de lei](https://agerpres.ro/documentare/2026/08/31/x--1589433). Mai erau câteva luni bune până la anunțul de acum. Următoarea sesiune ar urma să înceapă la 1 martie.
-
-Încă nu știm în ce măsură creșterea anunțată în decembrie se va regăsi în fondurile la care au acces și organizațiile neguvernamentale.
-
-Ministra a vorbit și despre [simplificarea finanțării multianuale](https://agerpres.ro/cultura-media/2026/12/21/ioana-ciocan-bugetul-ministerului-culturii-creste-cu-29-92-banii---investiti-in-programe-nationale--1624602). Sunt cel puțin la fel de curios să aflu cum va funcționa pe cât sunt să aflu ce sume vom avea la dispoziție anul viitor.
-
-Un copil care începe să învețe să cânte la vioară în septembrie va avea nevoie de profesor și în ianuarie. Chiar dacă între timp s-a încheiat un an bugetar.
-
-## Cât preț pun vecinii noștri pe cultură?
-
-Dacă vrem să vedem cum stau lucrurile în Ungaria, Polonia sau Franța, merită să lăsăm puțin deoparte bugetele ministerelor.
-
-Ce plătește guvernul și ce revine autorităților locale diferă mult de la o țară la alta. De aceea, Eurostat ia în calcul cheltuielile pentru cultură de la toate nivelurile administrației publice.
-
-Cele mai recente date comparabile, din 2024, arată cât au cheltuit autoritățile publice pentru servicii culturale în raport cu produsul intern brut al fiecărei țări.
+În România, unele filarmonici țin de consiliile județene, altele de Ministerul Culturii. Pentru a putea compara țările, Eurostat adună cheltuielile pentru servicii culturale de la toate nivelurile administrației publice.
 
 | Țara | Pondere în PIB |
 | --- | ---: |
@@ -138,30 +90,16 @@ Cele mai recente date comparabile, din 2024, arată cât au cheltuit autorităț
 
 *[Datele Eurostat pentru 2024](https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/80143.pdf?v=4517022536591864#page=3) se referă la serviciile culturale. Cheltuielile pentru radiodifuziune, televiziune și servicii editoriale sunt contabilizate separat. Unele date sunt provizorii.*
 
-Tabelul are câteva surprize.
+În 2024, România și Italia au alocat serviciilor culturale aceeași pondere din PIB, 0,3%. Cehia, Austria și Franța au alocat dublu. Polonia a urcat de la 0,6% în 2023 la 0,7% în 2024.
 
-Italia, cunoscută în toată lumea pentru patrimoniul ei cultural, se află la același nivel cu România. Iar Estonia, o țară mult mai mică decât a noastră, alocă serviciilor culturale o pondere de peste trei ori mai mare din PIB.
+Ar fi tentant să adăugăm 30% la cifra României și să vedem cât ne mai desparte de media europeană. Numai că în tabel intră și banii cheltuiți de primării și de consiliile județene. Iar creșterea anunțată luni se referă la bugetul unui singur minister.
 
-În cazul Ungariei, merită să vedem și sumele în euro.
+## Ce aș vrea să aflu în decembrie 2027
 
-În 2024, România a cheltuit puțin peste un miliard de euro pentru servicii culturale. Ungaria, cu o populație cam cât jumătate din cea a României, a cheltuit 1,85 miliarde. Cehia, aproape tot atât.
+La sfârșitul unui turneu, știi câți kilometri ai parcurs, câți spectatori ai avut și cât te-a costat fiecare deplasare. Ca să afli ce m-ar interesa pe mine, trebuie să mai dai un telefon, câteva luni mai târziu, la una dintre școlile unde ai organizat un recital.
 
-Poate că ne dăm mai bine seama cât de mare e diferența dacă ne gândim câte biblioteci, teatre, muzee și centre culturale trebuie să funcționeze din banii aceștia în România, din marile orașe până în cele mai mici localități.
+Au mai fost copiii la vreun concert de atunci?
 
-Chiar și după creșterea anunțată acum, vom mai avea destul de recuperat.
+Poate că de data asta au mers ei la filarmonică. Sau poate că în sala în care au ascultat un Stradivarius a venit, într-o marți oarecare, un cvartet de coarde.
 
-## Ce se mai poate întâmpla până în decembrie anul viitor?
-
-Guvernul a aprobat proiectul de buget pe 21 decembrie. Urmează procedura parlamentară. Pe [23 decembrie, Guvernul urmează să își angajeze răspunderea pe proiect](https://agerpres.ro/viata-parlamentara/2026/12/21/parlamentul-se-reuneste-miercuri-in-sedinta-comuna-pentru-angajarea-raspunderii-guvernului-pe-proiec--1624598). La ora la care scriu, cifrele se mai pot schimba.
-
-Vor urma rectificări bugetare, decizii ale instituțiilor, contracte și plăți. Am văzut chiar anul acesta cât de mare poate fi diferența dintre bugetul cu care pornești în ianuarie și banii pe care îi cheltuiești efectiv până în decembrie.
-
-Anul viitor, pe vremea asta, mi-ar plăcea să mă întorc la pagina 36.
-
-Aș vrea să știu ce s-a ales de cele douăzeci și opt de inițiative. În câte localități au ajuns, în ce limbă s-au adresat publicului, cine le-a organizat. Oare datorită uneia dintre ele s-a jucat, într-o mică localitate din Transilvania, primul spectacol de teatru după ani de zile? Au început copiii să învețe muzică tradițională? A reușit cineva să salveze câteva cutii cu fotografii vechi?
-
-Iar când va apărea proiectul de buget pentru 2028, aș căuta din nou acel 28.
-
-De data aceea, cu o coloană mai la stânga.
-
-Acolo unde acum scrie 3.
+Mi-ar plăcea ca, atunci când un copil întreabă „Și când mai veniți?”, cineva să poată deschide agenda și să-i spună data.
