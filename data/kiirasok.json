@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-25",
   "note": "Szervezeti kulturális pályázatok. Nyilvános: publication=verified, vagy korábbi nyitott bejegyzés. Várható tételhez openingConfirmed és opensAt kötelező. A dátum nélküli ismétlődés belső review. Elrejtés: határidő +48 óra, archivált adat megtartásával. stages: meghívásos későbbi szakaszok, nem új jelentkezési határidők. Dátum-only értékeknél a helyi nap vége technikai határ, nem hivatalos óra-perc.",
   "tags": {
     "ro": {
@@ -1257,6 +1257,46 @@
       "verificationSources": [
         "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf"
       ]
+    },
+    {
+      "id": "eit-resilience-roadmaps-2027",
+      "status": "open",
+      "publication": "verified",
+      "opensAt": "2026-11-25",
+      "dateOnly": false,
+      "deadlines": [
+        "2027-01-25T17:00:00+01:00"
+      ],
+      "langs": [
+        "hu",
+        "ro",
+        "en"
+      ],
+      "tags": [
+        "eu"
+      ],
+      "url": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+      "title": {
+        "hu": "EIT Resilience Roadmaps – kulturális eszközök a közösségi ellenálló képességért",
+        "ro": "EIT Resilience Roadmaps – reziliență comunitară prin cultură",
+        "en": "EIT Resilience Roadmaps – community resilience through culture"
+      },
+      "funder": {
+        "hu": "EIT Culture & Creativity",
+        "ro": "EIT Culture & Creativity",
+        "en": "EIT Culture & Creativity"
+      },
+      "who": {
+        "hu": "Romániában bejegyzett kulturális vagy kreatív jogi személy koordinátorként, más jogosult szervezet partnerként vehet részt. 2–4 független jogi személyből álló konzorcium, legalább egy közhatósággal. Kulturális és művészeti közösségi folyamatok a nemzedékek közötti méltányosság, klímaigazságosság vagy közösségi kohézió érdekében: 18 hónap, legalább 65 résztvevő és hat strukturált foglalkozás. Legfeljebb 127 500 euró/projekt, az elszámolható költségek akár 100%-a; kötelező önrész nincs. PIC és teljes angol nyelvű pályázat szükséges.",
+        "ro": "O entitate juridică culturală sau creativă înregistrată în România poate coordona, iar alte organizații eligibile pot participa ca parteneri. Consorțiu de 2–4 entități juridice independente, cu minimum o autoritate publică. Procese comunitare culturale și artistice pentru echitate intergenerațională, justiție climatică sau coeziune comunitară: 18 luni, minimum 65 de participanți și șase sesiuni structurate. Maximum 127 500 EUR/proiect, până la 100% din costurile eligibile; fără cofinanțare obligatorie. Sunt necesare PIC și o cerere integral în engleză.",
+        "en": "A cultural or creative legal entity registered in Romania may coordinate; other eligible organisations may participate as partners. Consortium of 2–4 independent legal entities including at least one public authority. Cultural and artistic community processes addressing intergenerational fairness, climate justice or community cohesion: 18 months, at least 65 participants and six structured sessions. Up to EUR 127,500 per project and 100% of eligible costs; no compulsory co-financing. PIC registration and an application entirely in English are required."
+      },
+      "lastVerifiedAt": "2026-12-25T00:48:00Z",
+      "verificationSources": [
+        "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+        "https://eit-culture-creativity.eu/sites/default/files/2026-11/EITCC_Resilience_Roadmaps_Call_25112026_To%20be%20published.pdf"
+      ],
+      "verificationNote": "Eligibility §4.2 (EU Member States), funding §§3.1–3.5; actual eligible costs; sustainability plan required; no revenue-sharing requirement."
     }
   ]
 }
