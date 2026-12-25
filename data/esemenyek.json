@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-25",
   "note": "Szakmai események; az esemény befejezése után 48 órával nyilvános elrejtés. registrationDeadline és registrationStatus szabályozza a jelentkezés állapotát. dateOnly esetén a helyi nap végét használjuk technikai határként.",
   "types": {
     "webinar": {
@@ -283,6 +283,42 @@
         "en": "English-language EACEA online funding information session for audiovisual organisations and professionals, accessible to participants from Romania. Romanian time: 11:00–13:00. No advance registration required; join via the official event page. No participation fee is specified."
       },
       "lastVerifiedAt": "2026-11-25T00:15:00Z",
+      "verificationSources": [
+        "https://www.eacea.ec.europa.eu/news-events/events/online-info-sessions-creative-europe-media-and-cross-sectoral-2027-2026-10-12_en",
+        "https://www.creativeeuropeireland.eu/news-events/eacea-funding-webinars-on-2027-media-calls"
+      ]
+    },
+    {
+      "id": "eacea-innovation-lab-2027-01-14",
+      "type": "infoday",
+      "start": "2027-01-14T10:00:00+01:00",
+      "end": "2027-01-14T12:00:00+01:00",
+      "dateOnly": false,
+      "online": true,
+      "langs": [
+        "hu",
+        "ro",
+        "en"
+      ],
+      "language": "en",
+      "registrationRequired": false,
+      "url": "https://www.eacea.ec.europa.eu/news-events/events/online-info-sessions-creative-europe-media-and-cross-sectoral-2027-2026-10-12_en",
+      "title": {
+        "hu": "Creative Innovation Lab 2027 – EACEA pályázati tájékoztató",
+        "ro": "Creative Innovation Lab 2027 – sesiune de informare EACEA",
+        "en": "Creative Innovation Lab 2027 – EACEA information session"
+      },
+      "organizer": {
+        "hu": "EACEA",
+        "ro": "EACEA",
+        "en": "EACEA"
+      },
+      "desc": {
+        "hu": "Angol nyelvű online tájékoztató kulturális, kreatív és audiovizuális szervezeteknek, romániai résztvevőknek is elérhető. Január 14-én 11:00–13:00, romániai idő szerint. Csatlakozás a hivatalos eseményoldal Join hivatkozásán; előzetes regisztráció nem szükséges. Külön részvételi díjat és regisztrációs határidőt nem közölnek.",
+        "ro": "Sesiune online în engleză pentru organizații culturale, creative și audiovizuale, accesibilă participanților din România. Pe 14 ianuarie, 11:00–13:00, ora României. Acces prin linkul Join de pe pagina oficială; fără înscriere prealabilă. Nu sunt indicate o taxă sau un termen separat de înscriere.",
+        "en": "English-language online information session for cultural, creative and audiovisual organisations, accessible to Romanian participants. On 14 January, 11:00–13:00 Romanian time. Join through the official event page; no advance registration is required. No participation fee or separate registration deadline is specified."
+      },
+      "lastVerifiedAt": "2026-12-25T00:50:00Z",
       "verificationSources": [
         "https://www.eacea.ec.europa.eu/news-events/events/online-info-sessions-creative-europe-media-and-cross-sectoral-2027-2026-10-12_en",
         "https://www.creativeeuropeireland.eu/news-events/eacea-funding-webinars-on-2027-media-calls"
