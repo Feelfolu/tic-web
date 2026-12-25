@@ -37,7 +37,8 @@
     "Calendar boundary, DST, stage, archive and language tests passed",
     "JS syntax checks passed",
     "Current-time status evaluation: 9 visible calls per language, including two expected; all seven old events hidden",
-    "Featured open calls: RCH, residency hosts, EIT Resilience Roadmaps"
+    "Featured open calls: RCH, residency hosts, EIT Resilience Roadmaps",
+    "Live data/kiirasok.json and data/esemenyek.json fetched with release query parameter; parsed JSON exactly matches published files."
   ],
   "hiddenByExistingLogic": [
     "zmina-resilience-cocreation-2",
@@ -54,12 +55,14 @@
   "accessErrors": [
     "Initial live version HTTP 503; recovered on subsequent direct request.",
     "Browser calendar navigation failed net::ERR_HTTP2_PROTOCOL_ERROR; reload prevented by browser URL policy. No browser workaround attempted.",
-    "Raiffeisen source retrieval returned iframe only; no deletion made."
+    "Raiffeisen source retrieval returned iframe only; no deletion made.",
+    "Unversioned live JSON requests intermittently returned HTTP 503; release-versioned requests succeeded."
   ],
   "deployment": {
     "commit": "5b5b2d10fb6a7b2b68d164247207c932526d55b4",
     "deployed": "2026-12-25T00:51:03Z",
-    "browserVerified": false
+    "browserVerified": false,
+    "liveDataVerified": true
   },
   "limitations": [
     "Full revalidation of all archived and review records incomplete",
