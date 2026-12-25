@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-25",
+  "complete": false,
+  "newCalls": 1,
+  "modifiedCalls": 0,
+  "newEvents": 1,
+  "modifiedEvents": 0,
+  "addedCalls": [
+    "eit-resilience-roadmaps-2027"
+  ],
+  "addedEvents": [
+    "eacea-innovation-lab-2027-01-14"
+  ],
+  "sources": [
+    "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+    "https://eit-culture-creativity.eu/sites/default/files/2026-11/EITCC_Resilience_Roadmaps_Call_25112026_To%20be%20published.pdf",
+    "https://www.heritageresearch-hub.eu/call/rch-2027-call/",
+    "https://culture.ec.europa.eu/culture-moves-europe/call-for-residency-hosts",
+    "https://www.visegradfund.org/grants",
+    "https://www.afcn.ro/finantari-proiecte-culturale.html",
+    "https://craft-tour.eu/open-call/",
+    "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2026/call-fiche_cerv-2026-citizens-rem_en.pdf",
+    "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf",
+    "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion",
+    "https://www.eacea.ec.europa.eu/news-events/events/online-info-sessions-creative-europe-media-and-cross-sectoral-2027-2026-10-12_en",
+    "https://bgazrt.hu/",
+    "https://zmina.eu/en/calls/zmina-resilience-cocreation-2",
+    "https://ortaklasa.iksv.org/en/call-for-cultural-collaboration/",
+    "https://www.europeanheritagedays.com/Call-European-Heritage-Days-Stories-2027-TC",
+    "https://nok.rmdsz.ro/palyazati-kiiras-mosolygo-karacsony-es-egyszulosok-karacsonya-2/",
+    "https://centruldeproiecte.ro/stiri/fondul-pentru-nevoi-culturale-de-urgenta-apel-deschis-pentru-proiecte-culturale-in-timisoara/",
+    "https://www.raiffeisencomunitati.org/",
+    "https://www.creativeeuropeireland.eu/news-events/eacea-funding-webinars-on-2027-media-calls"
+  ],
+  "checks": [
+    "33 call IDs and 8 event IDs unique; complete language fields validated",
+    "Calendar boundary, DST, stage, archive and language tests passed",
+    "JS syntax checks passed",
+    "Current-time status evaluation: 9 visible calls per language, including two expected; all seven old events hidden",
+    "Featured open calls: RCH, residency hosts, EIT Resilience Roadmaps"
+  ],
+  "hiddenByExistingLogic": [
+    "zmina-resilience-cocreation-2",
+    "ehd-stories-2027",
+    "bga-elektronikus-sajto-2026",
+    "culture-helps-solidarity-collab-2",
+    "ortaklasa-eu-turkiye-2026",
+    "rmdsz-nok-mosolygo-karacsony-2026",
+    "raiffeisen-comunitati-16",
+    "nka-kpf-kreativ-europa-onresz",
+    "timisoara-nevoi-culturale-urgenta-2026",
+    "nka-nyomtatott-kulturalis-sajto-2027"
+  ],
+  "accessErrors": [
+    "Initial live version HTTP 503; recovered on subsequent direct request.",
+    "Browser calendar navigation failed net::ERR_HTTP2_PROTOCOL_ERROR; reload prevented by browser URL policy. No browser workaround attempted.",
+    "Raiffeisen source retrieval returned iframe only; no deletion made."
+  ],
+  "deployment": {
+    "commit": "5b5b2d10fb6a7b2b68d164247207c932526d55b4",
+    "deployed": "2026-12-25T00:51:03Z",
+    "browserVerified": false
+  },
+  "limitations": [
+    "Full revalidation of all archived and review records incomplete",
+    "Live visual rendering, search, filters, language interactions and mobile checks blocked/not completed"
+  ]
+}
