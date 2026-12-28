@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-28",
+  "timeZone": "Europe/Bucharest",
+  "status": "published-awaiting-cron-verification",
+  "scope": "Nyilvános pályázatok státusz- és határidőellenőrzése, új lehetőségek keresése, archív források áttekintése, élő felület tesztelése.",
+  "counts": {
+    "newCalls": 2,
+    "modifiedCallContent": 0,
+    "reverifiedCallsMetadata": 9,
+    "newEvents": 0,
+    "modifiedEventContent": 0,
+    "reverifiedEventsMetadata": 1,
+    "newlyHiddenCalls": 0,
+    "newlyHiddenEvents": 0,
+    "alreadyHiddenCalls": 10,
+    "alreadyHiddenEvents": 7
+  },
+  "newCalls": [
+    "nka-konnyuzene-jazz-szakmai-programok-2027-502108-514",
+    "nka-hangfoglalo-indulo-2027-779144-221"
+  ],
+  "sourcesChecked": [
+    [
+      "NKA – 502108/514",
+      "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-konnyuzene-szakterulet-nyilt-palyazati-felhivasa-3/",
+      "Jogosult szervezetek és külhoni részvétel, támogatás, díj, önrész és január 11-i éjféli határidő ellenőrizve."
+    ],
+    [
+      "NKA – 779144/221",
+      "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/a-hangfoglalo-konnyuzene-tamogato-program-kollegium-nyilt-palyazati-felhivasa-25/",
+      "Jogi személy képviselő, külhoni lebonyolító, támogatás és január 21-i éjféli határidő ellenőrizve."
+    ],
+    [
+      "RCH",
+      "https://www.heritageresearch-hub.eu/call/rch-2027-call/",
+      "Előpályázat január 11.; júniusi szakasz meghívásos, nem új beadás."
+    ],
+    [
+      "Culture Moves Europe",
+      "https://culture.ec.europa.eu/culture-moves-europe/call-for-residency-hosts",
+      "Január 18-i határidő és két szakasz változatlan."
+    ],
+    [
+      "EIT",
+      "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+      "Január 25., 17 CET; feltételek változatlanok."
+    ],
+    [
+      "Creative Europe LIT",
+      "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-lit_en.pdf",
+      "Hivatalos útmutató és január 27-i határidő."
+    ],
+    [
+      "CERV",
+      "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2026/call-fiche_cerv-2026-citizens-rem_en.pdf",
+      "Február 24., 17 CET változatlan."
+    ],
+    [
+      "EUPPA",
+      "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf",
+      "Március 2-i beadás változatlan."
+    ],
+    [
+      "Visegrad",
+      "https://www.visegradfund.org/visegrad-grants-apply",
+      "Kifejezett 2027. január 1. 12 órai megnyitás és február 1. 12 órai zárás; 2027-es útmutató elérhető."
+    ],
+    [
+      "AFCN",
+      "https://www.afcn-proiecte.ro/apel-finantare.html",
+      "A jelenlegi oldal I/2027 eredményeket közöl. II/2027 új útmutató még nincs."
+    ],
+    [
+      "AFCN közlemény",
+      "https://agerpres.ro/documentare/2026/08/31/x--1589433",
+      "Az AFCN közleménye kifejezetten 2027. március 1-re jelenti be a kimaradt területek megnyitását."
+    ],
+    [
+      "CRAFT-TOUR",
+      "https://craft-tour.eu/open-call/",
+      "Elhalasztott határidő; új dátum nincs, folyamatos beadás jelzése megmarad."
+    ],
+    [
+      "EACEA esemény",
+      "https://www.eacea.ec.europa.eu/news-events/events/online-info-sessions-creative-europe-media-and-cross-sectoral-2027-2026-10-12_en",
+      "Január 14. 10–12 CET, online, angol, Join link."
+    ],
+    [
+      "BGA",
+      "https://bgazrt.hu/tamogatasok/",
+      "Új releváns közzététel nem igazolt; a régi sajtópályázat eredményei elérhetők."
+    ],
+    [
+      "Timișoara",
+      "https://centruldeproiecte.ro/finantari/",
+      "Korábbi pályázatok lezártak; új jövőbeli felhívás nincs a listán."
+    ],
+    [
+      "Communitas",
+      "https://www.communitas.ro/main/palyazas/current",
+      "2027-es új jogosult szervezeti kulturális kiírás nem igazolt."
+    ],
+    [
+      "UNESCO IFCD",
+      "https://www.unesco.org/creativity/en/ifcd/apply?hub=11",
+      "2026-os kör zárva."
+    ],
+    [
+      "Anna Lindh Hands-On",
+      "https://alf.website/en/alf-hands-on-call-for-trainers-2/",
+      "Novemberi első szakasz zárva; január 14. második szakasz miatt nem publikáltam új jelentkezőknek."
+    ],
+    [
+      "On the Move",
+      "https://www.on-the-move.org/news",
+      "Felfedezés; új igazolt nyilvános tétel innen nem került be."
+    ]
+  ],
+  "archivedSourcesRevisited": [
+    "zmina-resilience-cocreation-2",
+    "ehd-stories-2027",
+    "bga-elektronikus-sajto-2026",
+    "culture-helps-solidarity-collab-2",
+    "ortaklasa-eu-turkiye-2026",
+    "rmdsz-nok-mosolygo-karacsony-2026",
+    "nka-kpf-kreativ-europa-onresz",
+    "nka-nyomtatott-kulturalis-sajto-2027",
+    "timisoara-nevoi-culturale-urgenta-2026"
+  ],
+  "technicalChanges": [
+    "Folyamatos beadásnál és még nem közölt határidőnél nincs Infinity-visszaszámlálás.",
+    "Hat teszteset három nyelven, és a dátummal rendelkező visszaszámlálás megőrzésének tesztje.",
+    "Verziózott pályázati script az index.html és calendar.html lapokon."
+  ],
+  "tests": [
+    "node tools/check_calendar.cjs sikeres",
+    "JS szintaxisellenőrzések sikeresek",
+    "GitHub push ellenőrzés sikeres: run 52197099962",
+    "Aktuális idővel HU 11, RO 9, EN 9 tétel, két várható; a magyar új tételek csak HU-ban.",
+    "Főoldali kiemelések számítása: HU RCH/NKA szakmai/CME; RO és EN RCH/CME/EIT."
+  ],
+  "browserBeforeDeployment": [
+    "HU/RO/EN naptár betöltés és nyelvváltás",
+    "Resilience keresés 1 találattal",
+    "Expected szűrő 2 találat; román témaszűrővel 1 AFCN",
+    "Eseményoldalon egy január 14-i EACEA-kártya, korábbi hét esemény nem látható",
+    "Főoldalon három legközelebbi nyitott pályázat, a korábbi adatokkal"
+  ],
+  "accessErrors": [
+    "Raiffeisen forrás csak iframe-et adott; meglévő adat megőrizve.",
+    "cultura.ro, interregnext.ro és német szövetségi kulturális alap megadott oldala nem volt visszaolvasható.",
+    "Az élő version.json kezdetben ellenőrző HTML-oldalt adott; a böngészős naptár később normálisan betöltött."
+  ],
+  "pendingReview": [
+    "Creative Europe Flanders januári képzések: részvételi nyelv és regisztráció még ellenőrizendő, nincs publikálva.",
+    "A publication=review és excluded rekordok megmaradtak belsőként."
+  ],
+  "limitations": [
+    "A teljes archívum és minden belső review rekord valamennyi feltételének újraellenőrzése nem teljes.",
+    "Mobilnézet böngészős ellenőrzése még nincs elvégezve."
+  ],
+  "deployment": {
+    "releaseCommit": "364dc2445239fb06f5102ef162e92991f1a43577",
+    "deployed": false,
+    "liveDataVerified": false,
+    "browserAfterDeploymentVerified": false
+  }
+}
