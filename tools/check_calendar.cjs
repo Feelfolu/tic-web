@@ -27,6 +27,18 @@ assert.equal(c.dateValue('2027-03-28','Europe/Bucharest',true).toISOString(),'20
 assert.equal(c.dateValue('2027-10-31','Europe/Bucharest',true).toISOString(),'2027-10-31T22:00:00.000Z');
 assert.equal(ev.visible({start:'2026-11-17T14:00:00+01:00',end:'2026-11-17T16:00:00+01:00'},at('2026-11-19T14:59:59Z')),true);
 assert.equal(ev.visible({start:'2026-11-17T14:00:00+01:00',end:'2026-11-17T16:00:00+01:00'},at('2026-11-19T15:00:00Z')),false);
+// Calls without a deadline must not show a fabricated relative countdown.
+for (const lang of ['hu','ro','en']) {
+ for (const flags of [{rolling:true},{deadlinePending:true}]) {
+  const call={...base,...flags,deadlines:[]};
+  const html=c.card({call,st:c.state(call,at('2026-12-28'))},lang,{tags:{}});
+  assert.ok(!html.includes('Infinity'));
+  assert.ok(!html.includes('class="rel"'));
+  assert.ok(html.includes(flags.rolling?c.T[lang].rolling:c.T[lang].pending));
+ }
+ const call={...base,deadlines:[new Date(Date.now()+14*86400000).toISOString()]};
+ assert.ok(c.card({call,st:c.state(call,new Date())},lang,{tags:{}}).includes('class="rel"'));
+}
 const data = JSON.parse(fs.readFileSync('data/kiirasok.json'));
 assert.equal(new Set(data.calls.map(x=>x.id)).size,data.calls.length);
 const events = JSON.parse(fs.readFileSync('data/esemenyek.json'));
