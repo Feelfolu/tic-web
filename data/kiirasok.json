@@ -638,13 +638,14 @@
         "en": "International Visegrad Fund"
       },
       "who": {
-        "hu": "Romániai jogi személyek pályázóként vagy partnerként, legalább három különböző V4-országbeli szervezet részvételével. Kulturális együttműködés és közös örökség, legfeljebb 18 hónap; akár 100%-os finanszírozás. A projektnek érdemi V4-regionális hatást kell elérnie.",
-        "ro": "Entități juridice din România pot fi solicitanți sau parteneri, cu minimum trei organizații din trei țări V4 diferite. Cooperare culturală și patrimoniu comun; maximum 18 luni, finanțare de până la 100%. Proiectul trebuie să genereze impact regional real în V4.",
-        "en": "Romanian legal entities may apply or partner, with at least three organisations from three different V4 countries. Cultural cooperation and shared heritage; up to 18 months and up to 100% funding. Projects must deliver meaningful regional impact in the V4."
+        "hu": "Romániai jogi személyek pályázóként vagy partnerként, legalább három különböző V4-országbeli szervezet részvételével. Kulturális együttműködés és közös örökség, legfeljebb 18 hónap; akár 100%-os finanszírozás. A projektnek érdemi V4-regionális hatást kell elérnie. A pályázónak és minden partnernek a határidő előtt legalább egy éve bejegyezve és aktívan működve kell lennie. Magánszemély, egyéni vállalkozó, politikai párt és közvetlen államigazgatási szerv nem jogosult.",
+        "ro": "Entități juridice din România pot fi solicitanți sau parteneri, cu minimum trei organizații din trei țări V4 diferite. Cooperare culturală și patrimoniu comun; maximum 18 luni, finanțare de până la 100%. Proiectul trebuie să genereze impact regional real în V4. Solicitantul și fiecare partener trebuie să fie înregistrați și activi de minimum un an înaintea termenului. Persoanele fizice, întreprinzătorii individuali, partidele și organismele direct subordonate administrației de stat nu sunt eligibile.",
+        "en": "Romanian legal entities may apply or partner, with at least three organisations from three different V4 countries. Cultural cooperation and shared heritage; up to 18 months and up to 100% funding. Projects must deliver meaningful regional impact in the V4. The applicant and every partner must have been legally established and actively operating for at least one year before the deadline. Individuals, sole traders, political parties and bodies directly subordinate to state administration are ineligible."
       },
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-28T00:49:32Z",
       "verificationSources": [
-        "https://www.visegradfund.org/visegrad-grants-apply"
+        "https://www.visegradfund.org/visegrad-grants-apply",
+        "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf"
       ],
       "opensAt": "2027-01-01T12:00:00+01:00",
       "openingConfirmed": true,
