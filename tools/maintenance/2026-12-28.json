@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "timeZone": "Europe/Bucharest",
-  "status": "published-awaiting-cron-verification",
+  "status": "deployed-and-browser-verified",
   "scope": "Nyilvános pályázatok státusz- és határidőellenőrzése, új lehetőségek keresése, archív források áttekintése, élő felület tesztelése.",
   "counts": {
     "newCalls": 2,
@@ -164,8 +164,32 @@
   ],
   "deployment": {
     "releaseCommit": "975c2c0b2cb549435179cc7ae8c6ba935d1f2f23",
-    "deployed": false,
-    "liveDataVerified": false,
-    "browserAfterDeploymentVerified": false
-  }
+    "deployedCommit": "f711ce9e9947a93afe3e0a2566f588215582dcd1",
+    "deployedAt": "2026-12-28T00:51:02Z",
+    "deployed": true,
+    "versionEndpointVerified": true,
+    "renderedDataVerified": true,
+    "liveDataJSONCompared": false,
+    "browserAfterDeploymentVerified": true
+  },
+  "automation": [
+    {
+      "id": "Automation_41e39e8c0e64819186a97724bfbf9231",
+      "title": "TIC naptárak frissítése",
+      "is_enabled": true,
+      "schedule_status": "active",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Europe/Bucharest:20261113T020000\nRRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR;BYHOUR=2;BYMINUTE=0;BYSECOND=0\nEND:VEVENT",
+      "next_run_time": "2026-12-28T02:00:00+02:00"
+    }
+  ],
+  "browserAfterDeployment": [
+    "data/version.json: f711ce9e9947a93afe3e0a2566f588215582dcd1, 2026-12-28T00:51:02Z (02:51:02 romániai idő)",
+    "HU: 11 kiírás, mindkét új NKA-kártya helyes romániai határidővel; Hangfoglaló keresés 1 találat.",
+    "RO és EN: 9 kiírás, a magyar NKA-tételek nem jelennek meg.",
+    "CRAFT-TOUR Infinity-visszaszámlálás egyik nyelven sincs.",
+    "Visegrad egyéves jogosultsági feltétel megjelent.",
+    "HU főoldali kiemelések: RCH, NKA szakmai programok, CME; EN: RCH, CME, EIT.",
+    "Eseményoldal újratöltve: január 14. EACEA 11:00–13:00 romániai idő, angol, online.",
+    "Asztali képernyőképen arculat, kereső és szűrők rendben."
+  ]
 }
