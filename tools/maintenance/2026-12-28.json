@@ -5,8 +5,8 @@
   "scope": "Nyilvános pályázatok státusz- és határidőellenőrzése, új lehetőségek keresése, archív források áttekintése, élő felület tesztelése.",
   "counts": {
     "newCalls": 2,
-    "modifiedCallContent": 0,
-    "reverifiedCallsMetadata": 9,
+    "modifiedCallContent": 1,
+    "reverifiedCallsMetadata": 8,
     "newEvents": 0,
     "modifiedEventContent": 0,
     "reverifiedEventsMetadata": 1,
@@ -130,14 +130,17 @@
   "technicalChanges": [
     "Folyamatos beadásnál és még nem közölt határidőnél nincs Infinity-visszaszámlálás.",
     "Hat teszteset három nyelven, és a dátummal rendelkező visszaszámlálás megőrzésének tesztje.",
-    "Verziózott pályázati script az index.html és calendar.html lapokon."
+    "Verziózott pályázati script az index.html és calendar.html lapokon.",
+    "Visegrad 2027: legalább egyéves bejegyzés és aktív működés, illetve kizárt szervezettípusok pontosítása mindhárom nyelven."
   ],
   "tests": [
     "node tools/check_calendar.cjs sikeres",
     "JS szintaxisellenőrzések sikeresek",
     "GitHub push ellenőrzés sikeres: run 52197099962",
     "Aktuális idővel HU 11, RO 9, EN 9 tétel, két várható; a magyar új tételek csak HU-ban.",
-    "Főoldali kiemelések számítása: HU RCH/NKA szakmai/CME; RO és EN RCH/CME/EIT."
+    "Főoldali kiemelések számítása: HU RCH/NKA szakmai/CME; RO és EN RCH/CME/EIT.",
+    "A ténylegesen publikált script- és tesztbájtokkal is sikeres naptárteszt; a módosított sorok whitespace-ellenőrzése tiszta.",
+    "python tools/build_blog.py . sikeres: 7 megjelent cikk, 0 piszkozat. A generált blogfájlok nem kerültek közzétételre ebből a futásból."
   ],
   "browserBeforeDeployment": [
     "HU/RO/EN naptár betöltés és nyelvváltás",
@@ -160,7 +163,7 @@
     "Mobilnézet böngészős ellenőrzése még nincs elvégezve."
   ],
   "deployment": {
-    "releaseCommit": "364dc2445239fb06f5102ef162e92991f1a43577",
+    "releaseCommit": "975c2c0b2cb549435179cc7ae8c6ba935d1f2f23",
     "deployed": false,
     "liveDataVerified": false,
     "browserAfterDeploymentVerified": false
