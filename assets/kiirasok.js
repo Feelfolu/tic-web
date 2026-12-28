@@ -136,7 +136,7 @@
       when = '<p class="when">' + esc(t.opening + ": " + fmtDeadline(c, st, t)) + "</p>";
     } else {
       var n = st.deadline ? daysBetween(new Date(), st.deadline) : Infinity;
-      var rel = st.kind === "closed" ? "" : (n <= 0 ? t.today : n === 1 ? t.tomorrow : t.left(n));
+      var rel = st.kind === "closed" || !st.deadline ? "" : (n <= 0 ? t.today : n === 1 ? t.tomorrow : t.left(n));
       pill = st.kind === "closed" ? '<span class="pill pill-closed">' + esc(t.closed) + "</span>"
         : n <= 7 ? '<span class="pill pill-soon">' + esc(t.soon) + "</span>"
         : '<span class="pill pill-open">' + esc(t.open) + "</span>";
