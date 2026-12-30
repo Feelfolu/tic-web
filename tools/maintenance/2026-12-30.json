@@ -10,7 +10,8 @@
     "newlyHiddenCalls": 0,
     "newlyHiddenEvents": 0,
     "alreadyHiddenCalls": 10,
-    "alreadyHiddenEvents": 7
+    "alreadyHiddenEvents": 7,
+    "updatedInternalReview": 1
   },
   "newCalls": [
     "nka-irodalmi-rendezvenyek-2027-501108-391-392",
@@ -159,6 +160,10 @@
     {
       "source": "https://www.ioc.unesco.org/en/sea-beyond-multi-partner-trust-fund",
       "reason": "Hozzáférési akadály; cél és romániai szervezeti jogosultság további ellenőrzésre vár."
+    },
+    {
+      "source": "https://www.umpcultura.ro/noutati_doc_2285_anun-de-presa-br-calendarul-estimativ-al-apelurilor-ro-cultura_pg_0.htm",
+      "reason": "2026-12-11-i hivatalos becslés: műemlék-revitalizálás III/2027, kortárs művészet és együttműködés IV/2027; a programszerződés aláírásától függ. Pontos megnyitás és végleges jogosultság nincs: publication=review marad, nem nyilvános."
     }
   ],
   "tests": [
@@ -167,14 +172,17 @@
     "Pontos Visegrad megnyitás: expected 2027-01-01T10:59:59Z; open 11:00:00Z",
     "Kapcsolódó eseményazonosító létezése ellenőrizve",
     "48 órás lejárat, DST, meghívásos és független fordulók: meglévő regressziós tesztek sikeresek",
-    "Változatlan blog-generátor: 7 megjelent cikk, 0 piszkozat; nem publikált blogmódosítást"
+    "Változatlan blog-generátor: 7 megjelent cikk, 0 piszkozat; nem publikált blogmódosítást",
+    "GitHub CI sikeres: run 52646137377",
+    "Aktuális láthatóság: HU 14, RO 10, EN 10; magyar főoldali három: irodalmi programok, táncművészeti sajtó, RCH.",
+    "Új NKA-felhívások határidő és +48 óra határértékei sikeresek."
   ],
   "limitations": [
     "A teljes belső review lista és az archív tételek összes feltételének újraellenőrzése nem teljes.",
     "Mobilnézet külön böngészős ellenőrzése nem történt."
   ],
   "deployment": {
-    "releaseCommit": "ab2ce517f7aed71973be25cf3055dff55b6c1aef",
+    "releaseCommit": "07ca0b7efade804554ae9b1e9afafcd417001bce",
     "liveVersionVerified": false,
     "browserVerified": false
   }
