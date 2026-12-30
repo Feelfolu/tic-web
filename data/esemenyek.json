@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "note": "Szakmai események; az esemény befejezése után 48 órával nyilvános elrejtés. registrationDeadline és registrationStatus szabályozza a jelentkezés állapotát. dateOnly esetén a helyi nap végét használjuk technikai határként.",
   "types": {
     "webinar": {
@@ -318,7 +318,7 @@
         "ro": "Sesiune online în engleză pentru organizații culturale, creative și audiovizuale, accesibilă participanților din România. Pe 14 ianuarie, 11:00–13:00, ora României. Acces prin linkul Join de pe pagina oficială; fără înscriere prealabilă. Nu sunt indicate o taxă sau un termen separat de înscriere.",
         "en": "English-language online information session for cultural, creative and audiovisual organisations, accessible to Romanian participants. On 14 January, 11:00–13:00 Romanian time. Join through the official event page; no advance registration is required. No participation fee or separate registration deadline is specified."
       },
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://www.eacea.ec.europa.eu/news-events/events/online-info-sessions-creative-europe-media-and-cross-sectoral-2027-2026-10-12_en",
         "https://www.creativeeuropeireland.eu/news-events/eacea-funding-webinars-on-2027-media-calls"
