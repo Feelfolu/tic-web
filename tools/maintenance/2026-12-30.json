@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-30",
+  "status": "published-awaiting-live-verification",
+  "counts": {
+    "newCalls": 3,
+    "modifiedCallContent": 2,
+    "callVerificationMetadataRefreshed": 11,
+    "newEvents": 0,
+    "modifiedEvents": 1,
+    "newlyHiddenCalls": 0,
+    "newlyHiddenEvents": 0,
+    "alreadyHiddenCalls": 10,
+    "alreadyHiddenEvents": 7
+  },
+  "newCalls": [
+    "nka-irodalmi-rendezvenyek-2027-501108-391-392",
+    "nka-tancmuveszeti-sajto-2027-512",
+    "crea-cross-2027-innovlab"
+  ],
+  "modifiedCalls": [
+    "nka-konnyuzene-jazz-szakmai-programok-2027-502108-514",
+    "nka-hangfoglalo-indulo-2027-779144-221"
+  ],
+  "changes": [
+    "A két korábbi NKA-tétel előadó-művészeti témacímkéje pótolva.",
+    "A január 14-i EACEA esemény related kapcsolata az új Innovation Lab kiíráshoz hozzáadva."
+  ],
+  "recheckedActiveCalls": [
+    "rch-joint-call-2027",
+    "craft-tour-open-call",
+    "crea-cult-2027-lit",
+    "visegrad-grants-2027-02",
+    "cerv-european-remembrance",
+    "culture-moves-europe-residency-hosts-2027",
+    "afcn-sesiunea-ii-2027",
+    "crea-cult-2027-euppa",
+    "eit-resilience-roadmaps-2027",
+    "nka-konnyuzene-jazz-szakmai-programok-2027-502108-514",
+    "nka-hangfoglalo-indulo-2027-779144-221"
+  ],
+  "sourcesChecked": [
+    {
+      "name": "NKA – 502108/514",
+      "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-konnyuzene-szakterulet-nyilt-palyazati-felhivasa-3/",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "NKA – 779144/221",
+      "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/a-hangfoglalo-konnyuzene-tamogato-program-kollegium-nyilt-palyazati-felhivasa-25/",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "RCH",
+      "url": "https://www.heritageresearch-hub.eu/call/rch-2027-call/",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "Culture Moves Europe",
+      "url": "https://culture.ec.europa.eu/culture-moves-europe/call-for-residency-hosts",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "EIT",
+      "url": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "Creative Europe LIT",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-lit_en.pdf",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "CERV",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2026/call-fiche_cerv-2026-citizens-rem_en.pdf",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "EUPPA",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "Visegrad",
+      "url": "https://www.visegradfund.org/visegrad-grants-apply",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "AFCN",
+      "url": "https://www.afcn-proiecte.ro/apel-finantare.html",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "CRAFT-TOUR",
+      "url": "https://craft-tour.eu/open-call/",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "EACEA esemény",
+      "url": "https://www.eacea.ec.europa.eu/news-events/events/online-info-sessions-creative-europe-media-and-cross-sectoral-2027-2026-10-12_en",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "BGA",
+      "url": "https://bgazrt.hu/tamogatasok/",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "Communitas",
+      "url": "https://www.communitas.ro/main/palyazas/current",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "UNESCO IFCD",
+      "url": "https://www.unesco.org/creativity/en/ifcd/apply?hub=11",
+      "scope": "Aktuális hivatalos oldal és státusz/határidő áttekintése; meglévő főadatban nem találtam változást."
+    },
+    {
+      "name": "NKA irodalmi programok",
+      "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-anyanyelvi-kultura-kollegiuma-nyilt-palyazati-felhivasa-6/",
+      "scope": "501108/391–392 kulturális cél, szervezeti és külhoni jogosultság, önrész, nevezési díj és január 5-i zárás ellenőrizve."
+    },
+    {
+      "name": "NKA táncművészeti sajtó",
+      "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-tancmuveszet-szakterulet-nyilt-palyazati-felhivasa-5/",
+      "scope": "Két altéma és külhoni jogi személy kiadók; január 6-i éjféli zárás; nincs önkényes támogatási minimum."
+    },
+    {
+      "name": "Creative Innovation Lab",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cross-2027-innovlab_en.pdf",
+      "scope": "§2,4,6,10: jogosultság, többségi tulajdon, önálló és partneri részvétel, 80% támogatás, április 22-i zárás; az audiovizuális és más kulturális ágazat együttes lefedése kötelező."
+    }
+  ],
+  "archivedSourcesRevisited": [
+    "zmina-resilience-cocreation-2",
+    "ehd-stories-2027",
+    "bga-elektronikus-sajto-2026",
+    "culture-helps-solidarity-collab-2",
+    "ortaklasa-eu-turkiye-2026",
+    "rmdsz-nok-mosolygo-karacsony-2026",
+    "raiffeisen-comunitati-16",
+    "nka-kpf-kreativ-europa-onresz",
+    "timisoara-nevoi-culturale-urgenta-2026",
+    "nka-nyomtatott-kulturalis-sajto-2027"
+  ],
+  "accessErrors": [
+    "Raiffeisen csak iframe-et adott; meglévő adat megőrizve.",
+    "UNESCO SEA BEYOND hivatalos oldal CAPTCHA miatt nem ellenőrizhető; a találat nem került publikálásra.",
+    "Creative Europe Vlaanderen eseményoldal és az Interreg ROHU hivatkozott listája nem volt visszaolvasható."
+  ],
+  "internalReview": [
+    {
+      "source": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-tancmuveszet-szakterulet-nyilt-palyazati-felhivasa-6/",
+      "reason": "Speciálisan nyilvántartott országos szakmai érdekképviseleti szervezet szükséges. Erdélyi jogosultság nem igazolt, nem publikált."
+    },
+    {
+      "source": "https://www.creativeeurope.be/nl/agenda/3-webinars-oproep-europese-samenwerkingsprojecten-coop2027",
+      "reason": "Regisztráció és részvételi nyelv nincs teljesen igazolva; nem publikált."
+    },
+    {
+      "source": "https://www.ioc.unesco.org/en/sea-beyond-multi-partner-trust-fund",
+      "reason": "Hozzáférési akadály; cél és romániai szervezeti jogosultság további ellenőrzésre vár."
+    }
+  ],
+  "tests": [
+    "JSON és egyedi azonosítók: sikeres",
+    "node tools/check_calendar.cjs: sikeres",
+    "Pontos Visegrad megnyitás: expected 2027-01-01T10:59:59Z; open 11:00:00Z",
+    "Kapcsolódó eseményazonosító létezése ellenőrizve",
+    "48 órás lejárat, DST, meghívásos és független fordulók: meglévő regressziós tesztek sikeresek",
+    "Változatlan blog-generátor: 7 megjelent cikk, 0 piszkozat; nem publikált blogmódosítást"
+  ],
+  "limitations": [
+    "A teljes belső review lista és az archív tételek összes feltételének újraellenőrzése nem teljes.",
+    "Mobilnézet külön böngészős ellenőrzése nem történt."
+  ],
+  "deployment": {
+    "releaseCommit": "ab2ce517f7aed71973be25cf3055dff55b6c1aef",
+    "liveVersionVerified": false,
+    "browserVerified": false
+  }
+}
