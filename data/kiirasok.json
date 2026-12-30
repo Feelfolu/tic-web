@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "note": "Szervezeti kulturális pályázatok. Nyilvános: publication=verified, vagy korábbi nyitott bejegyzés. Várható tételhez openingConfirmed és opensAt kötelező. A dátum nélküli ismétlődés belső review. Elrejtés: határidő +48 óra, archivált adat megtartásával. stages: meghívásos későbbi szakaszok, nem új jelentkezési határidők. Dátum-only értékeknél a helyi nap vége technikai határ, nem hivatalos óra-perc.",
   "tags": {
     "ro": {
@@ -138,7 +138,7 @@
         "en": "Cultural heritage and climate research by consortia of at least three eligible organisations in three countries. Romanian organisations may coordinate or partner subject to national funding rules. Pre-proposals: 11 January 2027, 15:00 Romanian time. The second stage, closing 16 June 2027 at 15:00 Romanian time, is by invitation only. Romanian national funding is restricted to eligible public heritage/climate research bodies, public museums and public heritage owners/managers; NGOs are not automatically eligible. EUR 150,000–300,000 per Romanian partner, 24 months."
       },
       "dateOnly": false,
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://www.heritageresearch-hub.eu/call/rch-2027-call/",
         "https://www.heritageresearch-hub.eu/app/uploads/2026/11/RCH-JTC-2027-Call-Text_final.pdf"
@@ -325,7 +325,7 @@
         "ro": "Meșteșugari profesioniști și microîntreprinderi meșteșugărești de până la cinci angajați, înregistrate în UE, în domenii precise (de ex. țesut, port popular, lemn, ceramică, bijuterii, instrumente muzicale). 5.000 euro sumă forfetară, fără cofinanțare, plus nouă luni de mentorat; implementare din ianuarie 2027. Conform FAQ oficial actualizat la 1 decembrie, depunerea rămâne deschisă; noul termen nu a fost încă anunțat.",
         "en": "Professional craftspeople and craft micro-enterprises with up to five employees registered in the EU, in listed sectors (e.g. weaving, folk costume, woodwork, ceramics, jewellery, instrument making). EUR 5,000 lump sum with no co-financing, plus nine months of mentoring; implementation from January 2027. The official FAQ updated on 1 December confirms applications remain open; the replacement deadline has not yet been announced."
       },
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://craft-tour.eu/open-call/"
       ],
@@ -605,7 +605,7 @@
         "ro": "Organizații din sectorul editorial, individual sau în consorțiu, pentru traducerea, publicarea și promovarea a cel puțin cinci opere literare europene. Până la 300.000 euro.",
         "en": "Publishing organisations, alone or in a consortium, translating, publishing and promoting at least five European literary works. Up to EUR 300,000."
       },
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion"
       ],
@@ -642,7 +642,7 @@
         "ro": "Entități juridice din România pot fi solicitanți sau parteneri, cu minimum trei organizații din trei țări V4 diferite. Cooperare culturală și patrimoniu comun; maximum 18 luni, finanțare de până la 100%. Proiectul trebuie să genereze impact regional real în V4. Solicitantul și fiecare partener trebuie să fie înregistrați și activi de minimum un an înaintea termenului. Persoanele fizice, întreprinzătorii individuali, partidele și organismele direct subordonate administrației de stat nu sunt eligibile.",
         "en": "Romanian legal entities may apply or partner, with at least three organisations from three different V4 countries. Cultural cooperation and shared heritage; up to 18 months and up to 100% funding. Projects must deliver meaningful regional impact in the V4. The applicant and every partner must have been legally established and actively operating for at least one year before the deadline. Individuals, sole traders, political parties and bodies directly subordinate to state administration are ineligible."
       },
-      "lastVerifiedAt": "2026-12-28T00:49:32Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://www.visegradfund.org/visegrad-grants-apply",
         "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf"
@@ -689,7 +689,7 @@
         "ro": "Organizații nonprofit și instituții, în consorțiu de cel puțin doi parteneri, pe teme de istorie europeană și cultura memoriei. 50.000–500.000 euro.",
         "en": "Non-profit organisations and institutions in a consortium of at least two, on European history and remembrance. EUR 50,000–500,000."
       },
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2026/call-fiche_cerv-2026-citizens-rem_en.pdf"
       ],
@@ -727,7 +727,7 @@
         "ro": "Entități juridice culturale din România sau altă țară Europa Creativă, care pot găzdui 1–5 artiști sau profesioniști din alte țări, cu cazare, spațiu de lucru și mentor. Sprijin pentru gazdă: 50 EUR/zi/rezident, plus sprijin pentru rezidenți și accesibilitate. Etapa a doua este doar pentru cei selectați în prima etapă.",
         "en": "Cultural legal entities based in Romania or another Creative Europe country, able to host 1–5 artists or professionals from other countries, with accommodation, workspace and a mentor. Host support: EUR 50/day/resident, plus resident and accessibility support. Phase 2 is restricted to successful phase 1 applicants."
       },
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://culture.ec.europa.eu/culture-moves-europe/call-for-residency-hosts"
       ],
@@ -968,7 +968,7 @@
       "deadlinePending": true,
       "dateOnly": true,
       "timeZone": "Europe/Bucharest",
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://agerpres.ro/documentare/2026/08/31/x--1589433",
         "https://www.afcn.ro/finantari.html"
@@ -1254,7 +1254,7 @@
         "ro": "Entități juridice din România active în artele spectacolului, în rol de coordonator sau partener, într-un consorțiu de minimum două entități independente din două țări eligibile. Conceperea premiului, două ceremonii și cooperare profesională europeană. Maximum 1 milion EUR; finanțare 85%, minimum 15% alte surse.",
         "en": "Romanian legal entities active in performing arts may coordinate or partner in a consortium of at least two independent entities from two eligible countries. Design the prize, deliver two award ceremonies and foster European professional cooperation. Up to EUR 1 million; 85% funding and at least 15% from other sources."
       },
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf"
       ]
@@ -1292,7 +1292,7 @@
         "ro": "O entitate juridică culturală sau creativă înregistrată în România poate coordona, iar alte organizații eligibile pot participa ca parteneri. Consorțiu de 2–4 entități juridice independente, cu minimum o autoritate publică. Procese comunitare culturale și artistice pentru echitate intergenerațională, justiție climatică sau coeziune comunitară: 18 luni, minimum 65 de participanți și șase sesiuni structurate. Maximum 127 500 EUR/proiect, până la 100% din costurile eligibile; fără cofinanțare obligatorie. Sunt necesare PIC și o cerere integral în engleză.",
         "en": "A cultural or creative legal entity registered in Romania may coordinate; other eligible organisations may participate as partners. Consortium of 2–4 independent legal entities including at least one public authority. Cultural and artistic community processes addressing intergenerational fairness, climate justice or community cohesion: 18 months, at least 65 participants and six structured sessions. Up to EUR 127,500 per project and 100% of eligible costs; no compulsory co-financing. PIC registration and an application entirely in English are required."
       },
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
         "https://eit-culture-creativity.eu/sites/default/files/2026-11/EITCC_Resilience_Roadmaps_Call_25112026_To%20be%20published.pdf"
@@ -1311,7 +1311,8 @@
         "hu"
       ],
       "tags": [
-        "hu"
+        "hu",
+        "performing"
       ],
       "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-konnyuzene-szakterulet-nyilt-palyazati-felhivasa-3/",
       "title": {
@@ -1323,7 +1324,7 @@
       "who": {
         "hu": "Romániában bejegyzett, regionális vagy országos hatókörű könnyűzenei és jazz szakmai, érdekképviseleti vagy civil szervezetek, szövetségek és oktatási intézmények pályázóként is részt vehetnek (502108/514); konzorcium nem kötelező. Szakmai rendezvények, konferenciák, versenyek és díjátadók támogatása, 2027. január–decemberi megvalósítással. Legfeljebb 10 millió Ft; akár 100% támogatás, főszabályként kötelező önrész nélkül, az állami támogatási szabályok szerint. Nevezési díj: az igényelt összeg 1%-a + 27% áfa, 1 millió Ft alatti igénynél 10 000 Ft + áfa. NKA-regisztráció szükséges, legalább öt munkanappal korábban indítandó. Határidő: január 11. éjfél magyarországi idő szerint, Romániában január 12. 01:00."
       },
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-konnyuzene-szakterulet-nyilt-palyazati-felhivasa-3/"
       ],
@@ -1341,7 +1342,8 @@
         "hu"
       ],
       "tags": [
-        "hu"
+        "hu",
+        "performing"
       ],
       "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/a-hangfoglalo-konnyuzene-tamogato-program-kollegium-nyilt-palyazati-felhivasa-25/",
       "title": {
@@ -1353,11 +1355,74 @@
       "who": {
         "hu": "Romániai jogi személy is pályázhat megfelelő induló előadó vagy zenekar képviseletében (779144/221). Legfeljebb egy nem szerzői nagylemez és korlátozott országos rádiós jelenlét; a korábbi programnyertesekre kizárások vonatkoznak. Saját zeneszámok felvétele, videoklip, fellépések és kommunikáció, 2027. január–decemberben. Egységesen 5 millió Ft; akár 100% támogatás, főszabályként kötelező önrész nélkül. Nevezési díj: 50 000 Ft + áfa. Kötelező mentor, legalább öt új stúdiófelvétel és budapesti élő meghallgatás az előszűrés után. Magyarországi bankszámla hiányában magyarországi jogi személy pénzügyi lebonyolító vehető igénybe. NKA-regisztrációt legalább öt munkanappal korábban indítsanak. Határidő: január 21. éjfél magyarországi idő szerint, Romániában január 22. 01:00."
       },
-      "lastVerifiedAt": "2026-12-28T00:44:08Z",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/a-hangfoglalo-konnyuzene-tamogato-program-kollegium-nyilt-palyazati-felhivasa-25/"
       ],
       "verificationNote": "A jogosultak között a formáció képviseletében eljáró jogi személyek is szerepelnek; a felhívás külön rendelkezik a határon túli pályázók lebonyolítójáról. A meghallgatás értékelési szakasz, nem új beadási forduló. Megnyitási időpont nem közölt."
+    },
+    {
+      "id": "nka-irodalmi-rendezvenyek-2027-501108-391-392",
+      "title": {
+        "hu": "NKA – irodalmi és olvasásnépszerűsítő rendezvények"
+      },
+      "funder": {
+        "hu": "Nemzeti Kulturális Alap – Anyanyelvi Kultúra Kollégiuma"
+      },
+      "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-anyanyelvi-kultura-kollegiuma-nyilt-palyazati-felhivasa-6/",
+      "tags": [
+        "hu",
+        "publishing"
+      ],
+      "deadlines": [
+        "2027-01-06T00:00:00+01:00"
+      ],
+      "who": {
+        "hu": "Erdélyi szervezetek pályázóként is jogosultak. Kiadói tevékenységgel rendelkező szervezetek: 501108/391; nem könyvkiadási főtevékenységű szervezetek: 501108/392. Legalább öt összefüggő alkalom vagy 1–5 önálló irodalmi, olvasásnépszerűsítő rendezvény; megvalósítás 2026. október 1.–2027. szeptember 30. Akár 100% támogatás; főszabályként nincs kötelező önrész, az állami támogatási szabályok kivételével. Nevezési díj: 1% + áfa; 1 millió Ft alatti igénynél 10 000 Ft + áfa, 10 millió Ft fölött legfeljebb 100 000 Ft + áfa. A 392-es altémából kizártak az 501107/390 korábbi nyertesei. Magyarországi bankszámla hiányában magyarországi jogi személy lebonyolító vehető igénybe. NKA-regisztrációt legalább öt munkanappal korábban indítsanak. Zárás: január 5. éjfél magyarországi idő szerint."
+      },
+      "status": "open",
+      "publication": "verified",
+      "langs": [
+        "hu"
+      ],
+      "timeZone": "Europe/Budapest",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
+      "verificationSources": [
+        "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-anyanyelvi-kultura-kollegiuma-nyilt-palyazati-felhivasa-6/"
+      ],
+      "verificationNote": "A megnyitás pontos időpontja nem közölt. A két altéma azonos felhívás és határidő alatt szerepel; nem egymásra épülő beadási szakaszok. Összegigény felső határát nem adtuk meg, mert nincs egyértelműen közölt egyedi maximum."
+    },
+    {
+      "id": "nka-tancmuveszeti-sajto-2027-512",
+      "title": {
+        "hu": "NKA – táncművészeti nyomtatott és online sajtó 2027"
+      },
+      "funder": {
+        "hu": "Nemzeti Kulturális Alap – Előadó-művészetek Kollégiuma"
+      },
+      "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-tancmuveszet-szakterulet-nyilt-palyazati-felhivasa-5/",
+      "tags": [
+        "hu",
+        "performing",
+        "media"
+      ],
+      "deadlines": [
+        "2027-01-07T00:00:00+01:00"
+      ],
+      "who": {
+        "hu": "Romániában nyilvántartott magyar nyelvű táncművészeti sajtótermék jogi személy kiadója pályázhat; hitelesített magyar lapbejegyzési fordítás szükséges. Nyomtatott lap: 502101/512, korábbi megjelent lapszámmal, évi 4–12 számmal és kötelező digitális archiválással. Online lap: 502201/512, működő honlappal, új saját tartalommal; puszta printarchívum nem támogatható. Megvalósítás: 2027. január–december. Akár 100% támogatás, kötelező önrész nincs. Nevezési díj: az igény 1%-a + 27% áfa, 1 millió Ft alatt 10 000 Ft + áfa. Magyarországi bankszámla hiányában magyarországi jogi személy lebonyolító vehető igénybe. A regisztrációt legalább öt munkanappal korábban indítsák. Zárás: január 6. éjfél magyarországi idő szerint."
+      },
+      "status": "open",
+      "publication": "verified",
+      "langs": [
+        "hu"
+      ],
+      "timeZone": "Europe/Budapest",
+      "lastVerifiedAt": "2026-12-30T00:26:50Z",
+      "verificationSources": [
+        "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-tancmuveszet-szakterulet-nyilt-palyazati-felhivasa-5/"
+      ],
+      "verificationNote": "A megnyitás pontos időpontja nem közölt. A két altéma azonos felhívás és határidő alatt szerepel; nem egymásra épülő beadási szakaszok. Összegigény felső határát nem adtuk meg, mert nincs egyértelműen közölt egyedi maximum."
     }
   ]
 }
