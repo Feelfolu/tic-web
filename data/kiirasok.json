@@ -1423,6 +1423,49 @@
         "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-tancmuveszet-szakterulet-nyilt-palyazati-felhivasa-5/"
       ],
       "verificationNote": "A megnyitás pontos időpontja nem közölt. A két altéma azonos felhívás és határidő alatt szerepel; nem egymásra épülő beadási szakaszok. Összegigény felső határát nem adtuk meg, mert nincs egyértelműen közölt egyedi maximum."
+    },
+    {
+      "id": "crea-cross-2027-innovlab",
+      "status": "open",
+      "publication": "verified",
+      "opensAt": "2026-10-22",
+      "timeZone": "Europe/Brussels",
+      "deadlines": [
+        "2027-04-22T17:00:00+02:00"
+      ],
+      "langs": [
+        "hu",
+        "ro",
+        "en"
+      ],
+      "tags": [
+        "eu",
+        "media",
+        "publishing",
+        "heritage"
+      ],
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cross-2027-innovlab_en.pdf",
+      "title": {
+        "hu": "Creative Innovation Lab 2027 – ágazatközi kulturális innováció",
+        "ro": "Creative Innovation Lab 2027 – inovare culturală intersectorială",
+        "en": "Creative Innovation Lab 2027 – cross-sector cultural innovation"
+      },
+      "funder": {
+        "hu": "EACEA – Kreatív Európa",
+        "ro": "EACEA – Europa Creativă",
+        "en": "EACEA – Creative Europe"
+      },
+      "who": {
+        "hu": "Romániai köz- vagy magánjogi szervezetek önálló pályázóként, koordinátorként vagy partnerként; konzorciumnál legalább két független pályázó. Jogosult programországokhoz kötött többségi tulajdon szükséges. Innovatív digitális eszközök és megoldások: kötelező audiovizuális terület, továbbá zene, könyvek vagy múzeumok. 80% támogatás, legalább 20% egyéb forrás; egyedi támogatási plafon nincs. Tartalomgyártás és kulturális rendezvények költségei nem támogathatók. PIC-regisztráció szükséges.",
+        "ro": "Organizații publice sau private din România pot aplica individual, în calitate de coordonator sau partener; consorțiile au minimum doi solicitanți independenți. Este necesară proprietate majoritară legată de țările eligibile ale programului. Instrumente și soluții digitale inovatoare pentru audiovizual, obligatoriu, și muzică, cărți sau muzee. Finanțare 80%, minimum 20% alte surse; fără plafon individual al grantului. Producția de conținut și organizarea evenimentelor culturale nu sunt eligibile. Înregistrare PIC obligatorie.",
+        "en": "Romanian public or private legal entities may apply alone, coordinate or partner; consortia need at least two independent applicants. Majority ownership linked to eligible programme countries is required. Innovative digital tools and solutions must cover audiovisual and music, books or museums. Funding: 80%, with at least 20% from other sources; no individual grant ceiling. Content production and cultural event costs are ineligible. PIC registration is required."
+      },
+      "lastVerifiedAt": "2026-12-30T00:29:00Z",
+      "verificationSources": [
+        "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cross-2027-innovlab_en.pdf",
+        "https://www.creativeeuropeireland.eu/funding-opportunities/call/creative-innovation-lab"
+      ],
+      "verificationNote": "§§2,4,6,10. Deadline interpreted as 17:00 Brussels local time, as specified by call timetable and official Desk (16:00 Irish time); April daylight saving applies."
     }
   ]
 }
