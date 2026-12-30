@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "status": "published-awaiting-live-verification",
+  "status": "deployed-live-calendar-verified-events-browser-incomplete",
   "counts": {
     "newCalls": 3,
     "modifiedCallContent": 2,
@@ -11,7 +11,9 @@
     "newlyHiddenEvents": 0,
     "alreadyHiddenCalls": 10,
     "alreadyHiddenEvents": 7,
-    "updatedInternalReview": 1
+    "updatedInternalReview": 1,
+    "existingCallsStatusChanged": 0,
+    "existingEventsStatusChanged": 0
   },
   "newCalls": [
     "nka-irodalmi-rendezvenyek-2027-501108-391-392",
@@ -146,7 +148,8 @@
   "accessErrors": [
     "Raiffeisen csak iframe-et adott; meglévő adat megőrizve.",
     "UNESCO SEA BEYOND hivatalos oldal CAPTCHA miatt nem ellenőrizhető; a találat nem került publikálásra.",
-    "Creative Europe Vlaanderen eseményoldal és az Interreg ROHU hivatkozott listája nem volt visszaolvasható."
+    "Creative Europe Vlaanderen eseményoldal és az Interreg ROHU hivatkozott listája nem volt visszaolvasható.",
+    "Az élő events.html megnyitása böngészőben net::ERR_HTTP2_PROTOCOL_ERROR hibát adott; a böngésző az így létrejött hibalap vezérlését URL-szabállyal elutasította. Az eseménykártya megjelenését ebben a futásban nem sikerült élő böngészőben visszaellenőrizni."
   ],
   "internalReview": [
     {
@@ -175,15 +178,31 @@
     "Változatlan blog-generátor: 7 megjelent cikk, 0 piszkozat; nem publikált blogmódosítást",
     "GitHub CI sikeres: run 52646137377",
     "Aktuális láthatóság: HU 14, RO 10, EN 10; magyar főoldali három: irodalmi programok, táncművészeti sajtó, RCH.",
-    "Új NKA-felhívások határidő és +48 óra határértékei sikeresek."
+    "Új NKA-felhívások határidő és +48 óra határértékei sikeresek.",
+    "A végső jelentés előtti main commit GitHub CI: 52646426207, success."
   ],
   "limitations": [
     "A teljes belső review lista és az archív tételek összes feltételének újraellenőrzése nem teljes.",
-    "Mobilnézet külön böngészős ellenőrzése nem történt."
+    "Mobilnézet külön böngészős ellenőrzése nem történt.",
+    "Az eseménykapcsolat adatként és teszttel ellenőrzött, de az élő eseményoldali megjelenés böngészős ellenőrzése betöltési hiba miatt nem teljes."
   ],
   "deployment": {
     "releaseCommit": "07ca0b7efade804554ae9b1e9afafcd417001bce",
-    "liveVersionVerified": false,
-    "browserVerified": false
-  }
+    "observedLiveCommit": "32f0e6a7aa7182ff898ddbf5d917f25a722e596d",
+    "deployedAt": "2026-12-30T00:34:02Z",
+    "liveVersionVerified": true,
+    "browserVerified": true,
+    "calendarBrowserVerified": true,
+    "eventsBrowserVerified": false,
+    "checks": [
+      "HU 14, RO 10, EN 10 kártya, december 30-i frissítés.",
+      "Az új NKA-tételek csak HU nyelven; Innovation Lab mindhárom nyelven, április 22. 18:00 romániai idő.",
+      "Keresés: olvasásnépszerűsítő -> 1 találat.",
+      "Csak várható -> Visegrad és AFCN (2).",
+      "Előadó-művészet témaszűrő -> 4 találat, benne az új sajtópályázat és két javított címkéjű NKA-felhívás.",
+      "Főoldal HU: irodalmi programok, táncművészeti sajtó, RCH; RO: RCH, Culture Moves Europe, EIT.",
+      "Megosztási és hivatalos forráshivatkozások láthatók."
+    ]
+  },
+  "statusNote": "A két új NKA-kártya a hivatalos határidő szerint számolt állapottal jelent meg; meglévő tételnél új lezárást vagy elrejtést nem észleltem. A korábban elrejtett 10 pályázat és 7 esemény archiválva megmaradt."
 }
