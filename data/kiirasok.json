@@ -1182,16 +1182,22 @@
         "en": "Romanian Ministry of Culture"
       },
       "who": {
-        "hu": "Romániai kulturális szervezetek; 47,5 millió eurós keret.",
-        "ro": "Organizații culturale din România; buget de 47,5 milioane euro.",
-        "en": "Cultural organisations in Romania; EUR 47.5 million budget."
+        "hu": "RO-CULTURA: műemlékek fenntartható revitalizálása, illetve kortárs művészet és román–norvég kulturális együttműködés. Végleges jogosultság és keret a későbbi útmutatóban.",
+        "ro": "RO-CULTURA: revitalizarea sustenabilă a monumentelor istorice, artă contemporană și cooperare culturală româno-norvegiană. Eligibilitatea finală și bugetele vor fi stabilite în ghiduri.",
+        "en": "RO-CULTURA: sustainable revitalisation of historic monuments, contemporary art and Romanian–Norwegian cultural cooperation. Final eligibility and budgets await the call guidelines."
       },
       "when": {
         "hu": "Figyelendő: kiírási dátum még nincs",
         "ro": "De urmărit: nu există încă dată de lansare",
         "en": "To watch: no launch date yet"
       },
-      "publication": "review"
+      "publication": "review",
+      "url": "https://www.umpcultura.ro/noutati_doc_2285_anun-de-presa-br-calendarul-estimativ-al-apelurilor-ro-cultura_pg_0.htm",
+      "lastVerifiedAt": "2026-12-30T00:30:42Z",
+      "verificationSources": [
+        "https://www.umpcultura.ro/noutati_doc_2285_anun-de-presa-br-calendarul-estimativ-al-apelurilor-ro-cultura_pg_0.htm"
+      ],
+      "verificationNote": "2026-12-11-i hivatalos becslés: műemlék-revitalizálás III/2027, kortárs művészet és együttműködés IV/2027; a programszerződés aláírásától függ. Pontos megnyitás és végleges jogosultság nincs: publication=review marad, nem nyilvános."
     },
     {
       "id": "nka-nyomtatott-kulturalis-sajto-2027",
