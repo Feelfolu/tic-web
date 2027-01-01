@@ -1,0 +1,219 @@
+{
+  "date": "2027-01-01",
+  "status": "github-published-live-verification-blocked",
+  "counts": {
+    "newCalls": 4,
+    "newOpenCalls": 2,
+    "newExpectedCalls": 2,
+    "modifiedExistingCallContent": 0,
+    "existingCallDeadlineCheckMetadata": 14,
+    "newEvents": 1,
+    "modifiedExistingEvents": 0,
+    "newlyExpiredCalls": 0,
+    "newlyHiddenCalls": 0,
+    "newlyHiddenEvents": 0
+  },
+  "newCalls": [
+    "mittelyoung-2027",
+    "zmina-resilience-showcasing-3",
+    "zmina-resilience-showcasing-4",
+    "zmina-resilience-showcasing-5"
+  ],
+  "newEvents": [
+    "greenbeat-nexus-webinar-2027-01-13"
+  ],
+  "recheckedActiveCalls": [
+    "rch-joint-call-2027",
+    "craft-tour-open-call",
+    "crea-cult-2027-lit",
+    "visegrad-grants-2027-02",
+    "cerv-european-remembrance",
+    "culture-moves-europe-residency-hosts-2027",
+    "afcn-sesiunea-ii-2027",
+    "crea-cult-2027-euppa",
+    "eit-resilience-roadmaps-2027",
+    "nka-konnyuzene-jazz-szakmai-programok-2027-502108-514",
+    "nka-hangfoglalo-indulo-2027-779144-221",
+    "nka-irodalmi-rendezvenyek-2027-501108-391-392",
+    "nka-tancmuveszeti-sajto-2027-512",
+    "crea-cross-2027-innovlab"
+  ],
+  "changes": [
+    "A Mittelyoung szervezeti részvételét külön mutató HU/RO/EN kártya felvéve; a júliusi kiválasztás nem új nyílt pályázat.",
+    "A ZMINA 3., 4. és 5. forduló saját azonosítót kapott; a későbbi kettő megerősített dátummal Várható.",
+    "A ZMINA FAQ éves 60 000 EUR összesített plafonja, orosz/belarusz kapcsolati kizárása és ukrajnai biztonsági terv követelménye rögzítve.",
+    "Dátumpontosságú megnyitásnál nincs kitalált óra-perc; a későbbi pontos zárás továbbra is időponttal jelenik meg. Verziózott JS az index.html és calendar.html lapokon."
+  ],
+  "sourcesChecked": [
+    {
+      "id": "rch-joint-call-2027",
+      "url": "https://www.heritageresearch-hub.eu/call/rch-2027-call/",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "craft-tour-open-call",
+      "url": "https://craft-tour.eu/open-call/",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "crea-cult-2027-lit",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2027-LIT",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "visegrad-grants-2027-02",
+      "url": "https://www.visegradfund.org/apply/grants/visegrad-grants/",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "cerv-european-remembrance",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2026/call-fiche_cerv-2026-citizens-rem_en.pdf",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "culture-moves-europe-residency-hosts-2027",
+      "url": "https://culture.ec.europa.eu/culture-moves-europe/call-for-residency-hosts",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "afcn-sesiunea-ii-2027",
+      "url": "https://www.afcn-proiecte.ro/apel-finantare.html",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "crea-cult-2027-euppa",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "eit-resilience-roadmaps-2027",
+      "url": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "nka-konnyuzene-jazz-szakmai-programok-2027-502108-514",
+      "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-konnyuzene-szakterulet-nyilt-palyazati-felhivasa-3/",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "nka-hangfoglalo-indulo-2027-779144-221",
+      "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/a-hangfoglalo-konnyuzene-tamogato-program-kollegium-nyilt-palyazati-felhivasa-25/",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "nka-irodalmi-rendezvenyek-2027-501108-391-392",
+      "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-anyanyelvi-kultura-kollegiuma-nyilt-palyazati-felhivasa-6/",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "nka-tancmuveszeti-sajto-2027-512",
+      "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-tancmuveszet-szakterulet-nyilt-palyazati-felhivasa-5/",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "crea-cross-2027-innovlab",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cross-2027-innovlab_en.pdf",
+      "scope": "Aktuális hivatalos oldal, megnyitási/határidő-adat és státusz áttekintése; új módosítást nem igazoltam. A teljes feltétel-újraellenőrzés időbélyegét nem írtam felül."
+    },
+    {
+      "id": "mittelyoung-2027",
+      "sources": [
+        "https://www.mittelfest.org/en/mittelyoung/",
+        "https://www.mittelfest.org/wp-content/uploads/2026/12/Open-Call_MY2027-ENG.pdf",
+        "https://www.mittelfest.org/wp-content/uploads/2026/11/FAQ_MY_ENG.pdf"
+      ],
+      "scope": "Új bejegyzés jogosultsága, támogatása, időpontjai és feltételei ellenőrizve."
+    },
+    {
+      "id": "zmina-resilience-showcasing-3",
+      "sources": [
+        "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-3",
+        "https://zmina.eu/en/calls/",
+        "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-3"
+      ],
+      "scope": "Új bejegyzés jogosultsága, támogatása, időpontjai és feltételei ellenőrizve."
+    },
+    {
+      "id": "zmina-resilience-showcasing-4",
+      "sources": [
+        "https://zmina.eu/en/calls/zmina-resilience-showcasing-4",
+        "https://zmina.eu/en/calls/",
+        "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-3"
+      ],
+      "scope": "Új bejegyzés jogosultsága, támogatása, időpontjai és feltételei ellenőrizve."
+    },
+    {
+      "id": "zmina-resilience-showcasing-5",
+      "sources": [
+        "https://zmina.eu/en/calls/zmina-resilience-showcasing-5",
+        "https://zmina.eu/en/calls/",
+        "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-3"
+      ],
+      "scope": "Új bejegyzés jogosultsága, támogatása, időpontjai és feltételei ellenőrizve."
+    },
+    {
+      "url": "https://motovila.si/en/events/greenbeat-nexus-webinar-on-funding-for-the-music-sectors-green-transition/",
+      "scope": "Január 13. 10–11 CET, ingyenes, angol, Zoom, kötelező regisztráció; román szervezői részvétel; külön regisztrációs határidő nincs."
+    },
+    {
+      "url": "https://bgazrt.hu/tamogatasok/"
+    },
+    {
+      "url": "https://www.communitas.ro/main/palyazas/current"
+    },
+    {
+      "url": "https://interreg-rohu.eu/en/"
+    },
+    {
+      "url": "https://www.unesco.org/creativity/en/international-fund-cultural-diversity?hub=365"
+    },
+    {
+      "url": "https://www.umpcultura.ro/noutati_doc_2285_anun-de-presa-br-calendarul-estimativ-al-apelurilor-ro-cultura_pg_0.htm"
+    },
+    {
+      "url": "https://www.eacea.ec.europa.eu/news-events/events/online-info-sessions-creative-europe-media-and-cross-sectoral-2027-2026-10-12_en",
+      "scope": "Január 14. Innovation Lab 10–12 brüsszeli idő és Join link változatlan."
+    }
+  ],
+  "internalReview": [
+    {
+      "url": "https://greenbeatnexus.eu/",
+      "reason": "A pályázati tájékoztató ellenőrzött; a finanszírozási felhívás végleges útmutatója és romániai szervezeti feltételei nem kerültek teljes ellenőrzésre, ezért új pályázati kártyát nem publikáltam."
+    },
+    {
+      "url": "https://europeanspacesofculture.eu/news/european-spaces-of-culture-2027",
+      "reason": "EU-n kívüli projektek, helyi és EUNIC partnerek; romániai szervezetek konkrét résztvevői szerepe további ellenőrzést igényel."
+    },
+    {
+      "url": "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/a-vizualis-muveszetek-kollegiuma-filmmuveszet-szakterulet-nyilt-palyazati-felhivasa-4/",
+      "reason": "Újonnan felfedezett január 14-i filmes felhívás, külhoni szervezeti jogosultság nem teljesen ellenőrzött; nem publikált."
+    }
+  ],
+  "archive": {
+    "calls": 10,
+    "events": 7,
+    "newlyHidden": 0,
+    "note": "Korábbi rekordok megőrizve; 9 verified archív pályázat forrásoldala újra felkeresve. A bga-elektronikus-sajto-2026 külön forrása ebben a körben nem került újra felkeresésre. Raiffeisen csak iframe-et adott."
+  },
+  "tests": [
+    "JSON, azonosító-egyediség és nyelvi szabályok: node tools/check_calendar.cjs sikeres.",
+    "Új pályázatok: pontos megnyitás, zárás és +48 óra határértékek sikeresek.",
+    "Dátum-only megnyitásnál nincs 00:00; megnyitás után a 23:59-es zárás megmarad: mindhárom nyelven sikeres.",
+    "Aktuális számított láthatóság: HU 18, RO 14, EN 14; 4 várható. Visegrad január 1. 13:00 romániai idő előtt még várható.",
+    "Főoldali három számított HU: NKA irodalmi, NKA táncművészeti sajtó, RCH; RO/EN: RCH, Culture Moves Europe, EIT.",
+    "GitHub CI 53064912688: success (9ff201727e28f51ac70e36928346a4c8e5d935d5).",
+    "Változatlan blog-generátor: helyi korábbi teljes tartalommásolaton 7 megjelent cikk, 0 piszkozat. Nem publikált blogmódosítást."
+  ],
+  "deployment": {
+    "releaseCommit": "0b5f634d137dfde6c35851e641cb7aeab8a6df44",
+    "githubPublished": true,
+    "liveVersionVerified": false,
+    "browserVerified": false,
+    "reason": "Élő data/version.json, data/kiirasok.json és data/esemenyek.json HTTP 503; az 00:51 utáni egyszeri verzió-újraellenőrzés is HTTP 503. Böngésző: navigációs időtúllépés, majd chrome-error lapnál URL-szabály miatti vezérléselutasítás. A tárhely átvételét és az új kártyák élő megjelenését nem állítom sikeresnek."
+  },
+  "limitations": [
+    "A teljes review lista és minden archív feltétel újraellenőrzése nem teljes.",
+    "Böngészős keresés, szűrés, nyelvváltás, megosztás, mobilnézet és az új esemény élő megjelenése nem ellenőrizhető ebben a futásban.",
+    "Nincs igazolt hiányzó GitHub- vagy cPanel-jogosultság; a látott akadály betöltési/503 hiba. A meglévő adatokat elérhetetlenség miatt nem töröltem."
+  ]
+}
