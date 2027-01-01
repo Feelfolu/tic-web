@@ -122,9 +122,10 @@
   function fmtDeadline(call, st, t) {
     if (!st.deadline) return call.deadlinePending ? t.pending : t.rolling;
     var opts = { timeZone: TZ, year: "numeric", month: "long", day: "numeric" };
-    if (!call.dateOnly) { opts.hour = "2-digit"; opts.minute = "2-digit"; }
+    var dateOnly = st.kind === "expected" ? String(call.opensAt || "").length === 10 : call.dateOnly;
+    if (!dateOnly) { opts.hour = "2-digit"; opts.minute = "2-digit"; }
     var s = new Intl.DateTimeFormat(t.locale, opts).format(st.dateLabel ? new Date(st.dateLabel + "T12:00:00Z") : st.deadline);
-    if (!call.dateOnly) s += " (" + t.tz + ")";
+    if (!dateOnly) s += " (" + t.tz + ")";
     return s;
   }
 
