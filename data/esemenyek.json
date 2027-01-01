@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "note": "Szakmai események; az esemény befejezése után 48 órával nyilvános elrejtés. registrationDeadline és registrationStatus szabályozza a jelentkezés állapotát. dateOnly esetén a helyi nap végét használjuk technikai határként.",
   "types": {
     "webinar": {
@@ -326,6 +326,43 @@
       "related": [
         "crea-cross-2027-innovlab"
       ]
+    },
+    {
+      "id": "greenbeat-nexus-webinar-2027-01-13",
+      "type": "webinar",
+      "start": "2027-01-13T10:00:00+01:00",
+      "end": "2027-01-13T11:00:00+01:00",
+      "timeZone": "Europe/Ljubljana",
+      "dateOnly": false,
+      "online": true,
+      "langs": [
+        "hu",
+        "ro",
+        "en"
+      ],
+      "language": "en",
+      "registrationRequired": true,
+      "url": "https://motovila.si/en/events/greenbeat-nexus-webinar-on-funding-for-the-music-sectors-green-transition/",
+      "lastVerifiedAt": "2027-01-01T00:48:00Z",
+      "verificationSources": [
+        "https://motovila.si/en/events/greenbeat-nexus-webinar-on-funding-for-the-music-sectors-green-transition/",
+        "https://us02web.zoom.us/meeting/register/REigCkOFScWOdHZwfWcMGw"
+      ],
+      "title": {
+        "hu": "GreenBeat Nexus – pályázati webinárium a zenei ágazat zöld átállásáról",
+        "ro": "GreenBeat Nexus – webinar de finanțare pentru tranziția verde a sectorului muzical",
+        "en": "GreenBeat Nexus – funding webinar for the music sector’s green transition"
+      },
+      "organizer": {
+        "hu": "Tíz ország Kreatív Európa irodái, romániai részvétellel; On the Move",
+        "ro": "Birourile Europa Creativă din zece țări, inclusiv România; On the Move",
+        "en": "Creative Europe Desks from ten countries, including Romania; On the Move"
+      },
+      "desc": {
+        "hu": "Ingyenes, angol nyelvű Zoom-tájékoztató zenei szervezeteknek és szakembereknek, romániai idő szerint 11:00–12:00. Marie Le Sourd bemutatja az első GreenBeat Nexus felhívást, majd kérdések és válaszok. Kötelező regisztráció a hivatalos oldalon elérhető Zoom-űrlapon; külön jelentkezési határidőt nem közölnek.",
+        "ro": "Sesiune Zoom gratuită în engleză pentru organizații și profesioniști din muzică, 11:00–12:00 ora României. Marie Le Sourd prezintă primul apel GreenBeat Nexus, urmat de întrebări și răspunsuri. Înscriere obligatorie prin formularul Zoom de pe pagina oficială; fără termen separat anunțat.",
+        "en": "Free English-language Zoom session for music organisations and professionals, 11:00–12:00 Romanian time. Marie Le Sourd presents the first GreenBeat Nexus call, followed by Q&A. Registration is mandatory via the Zoom form linked on the official page; no separate registration deadline is announced."
+      }
     }
   ]
 }
