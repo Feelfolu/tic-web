@@ -151,7 +151,8 @@
       ],
       "opensAt": "2026-11-04",
       "timeZone": "Europe/Paris",
-      "publication": "verified"
+      "publication": "verified",
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "zmina-resilience-cocreation-2",
@@ -335,7 +336,8 @@
       ],
       "deadlines": [],
       "verificationNote": "Official FAQ updated 1 December: applications remain open; replacement deadline unannounced. rolling=true permits display without inventing a deadline.",
-      "rolling": true
+      "rolling": true,
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "ortaklasa-eu-turkiye-2026",
@@ -609,7 +611,8 @@
       "verificationSources": [
         "https://culture.ec.europa.eu/whats-new/news/creative-europe-opens-2027-call-for-literary-translation-and-promotion"
       ],
-      "publication": "verified"
+      "publication": "verified",
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "visegrad-grants-2027-02",
@@ -655,7 +658,8 @@
         "ro": "Deschidere: 1 ianuarie 2027, ora 13:00 în România.",
         "en": "Opens 1 January 2027, 13:00 Romanian time."
       },
-      "publication": "verified"
+      "publication": "verified",
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "cerv-european-remembrance",
@@ -693,7 +697,8 @@
       "verificationSources": [
         "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2026/call-fiche_cerv-2026-citizens-rem_en.pdf"
       ],
-      "publication": "verified"
+      "publication": "verified",
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "culture-moves-europe-residency-hosts-2027",
@@ -731,7 +736,8 @@
       "verificationSources": [
         "https://culture.ec.europa.eu/culture-moves-europe/call-for-residency-hosts"
       ],
-      "publication": "verified"
+      "publication": "verified",
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "timisoara-nevoi-culturale-urgenta-2026",
@@ -972,7 +978,8 @@
       "verificationSources": [
         "https://agerpres.ro/documentare/2026/08/31/x--1589433",
         "https://www.afcn.ro/finantari.html"
-      ]
+      ],
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "creative-europe-cooperation-2027",
@@ -1263,7 +1270,8 @@
       "lastVerifiedAt": "2026-12-30T00:26:50Z",
       "verificationSources": [
         "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf"
-      ]
+      ],
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "eit-resilience-roadmaps-2027",
@@ -1303,7 +1311,8 @@
         "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
         "https://eit-culture-creativity.eu/sites/default/files/2026-11/EITCC_Resilience_Roadmaps_Call_25112026_To%20be%20published.pdf"
       ],
-      "verificationNote": "Eligibility §4.2 (EU Member States), funding §§3.1–3.5; actual eligible costs; sustainability plan required; no revenue-sharing requirement."
+      "verificationNote": "Eligibility §4.2 (EU Member States), funding §§3.1–3.5; actual eligible costs; sustainability plan required; no revenue-sharing requirement.",
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "nka-konnyuzene-jazz-szakmai-programok-2027-502108-514",
@@ -1334,7 +1343,8 @@
       "verificationSources": [
         "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-konnyuzene-szakterulet-nyilt-palyazati-felhivasa-3/"
       ],
-      "verificationNote": "A pályázók köre és a regisztrációs/OSAP-rész határon túli szervezeteket is nevesít. Nincs meghívásos második beadási szakasz. Megnyitási időpontot nem közöltek; a felhívás aktív."
+      "verificationNote": "A pályázók köre és a regisztrációs/OSAP-rész határon túli szervezeteket is nevesít. Nincs meghívásos második beadási szakasz. Megnyitási időpontot nem közöltek; a felhívás aktív.",
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "nka-hangfoglalo-indulo-2027-779144-221",
@@ -1365,7 +1375,8 @@
       "verificationSources": [
         "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/a-hangfoglalo-konnyuzene-tamogato-program-kollegium-nyilt-palyazati-felhivasa-25/"
       ],
-      "verificationNote": "A jogosultak között a formáció képviseletében eljáró jogi személyek is szerepelnek; a felhívás külön rendelkezik a határon túli pályázók lebonyolítójáról. A meghallgatás értékelési szakasz, nem új beadási forduló. Megnyitási időpont nem közölt."
+      "verificationNote": "A jogosultak között a formáció képviseletében eljáró jogi személyek is szerepelnek; a felhívás külön rendelkezik a határon túli pályázók lebonyolítójáról. A meghallgatás értékelési szakasz, nem új beadási forduló. Megnyitási időpont nem közölt.",
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "nka-irodalmi-rendezvenyek-2027-501108-391-392",
@@ -1396,7 +1407,8 @@
       "verificationSources": [
         "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-anyanyelvi-kultura-kollegiuma-nyilt-palyazati-felhivasa-6/"
       ],
-      "verificationNote": "A megnyitás pontos időpontja nem közölt. A két altéma azonos felhívás és határidő alatt szerepel; nem egymásra épülő beadási szakaszok. Összegigény felső határát nem adtuk meg, mert nincs egyértelműen közölt egyedi maximum."
+      "verificationNote": "A megnyitás pontos időpontja nem közölt. A két altéma azonos felhívás és határidő alatt szerepel; nem egymásra épülő beadási szakaszok. Összegigény felső határát nem adtuk meg, mert nincs egyértelműen közölt egyedi maximum.",
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "nka-tancmuveszeti-sajto-2027-512",
@@ -1428,7 +1440,8 @@
       "verificationSources": [
         "https://nka.hu/kiemelt-kategoriak/palyaztatas/kollegiumok-felhivasai/az-eloado-muveszetek-kollegiuma-tancmuveszet-szakterulet-nyilt-palyazati-felhivasa-5/"
       ],
-      "verificationNote": "A megnyitás pontos időpontja nem közölt. A két altéma azonos felhívás és határidő alatt szerepel; nem egymásra épülő beadási szakaszok. Összegigény felső határát nem adtuk meg, mert nincs egyértelműen közölt egyedi maximum."
+      "verificationNote": "A megnyitás pontos időpontja nem közölt. A két altéma azonos felhívás és határidő alatt szerepel; nem egymásra épülő beadási szakaszok. Összegigény felső határát nem adtuk meg, mert nincs egyértelműen közölt egyedi maximum.",
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "crea-cross-2027-innovlab",
@@ -1471,7 +1484,8 @@
         "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cross-2027-innovlab_en.pdf",
         "https://www.creativeeuropeireland.eu/funding-opportunities/call/creative-innovation-lab"
       ],
-      "verificationNote": "§§2,4,6,10. Deadline interpreted as 17:00 Brussels local time, as specified by call timetable and official Desk (16:00 Irish time); April daylight saving applies."
+      "verificationNote": "§§2,4,6,10. Deadline interpreted as 17:00 Brussels local time, as specified by call timetable and official Desk (16:00 Irish time); April daylight saving applies.",
+      "lastDeadlineCheckAt": "2027-01-01T00:51:30Z"
     },
     {
       "id": "mittelyoung-2027",
