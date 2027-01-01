@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "note": "Szervezeti kulturális pályázatok. Nyilvános: publication=verified, vagy korábbi nyitott bejegyzés. Várható tételhez openingConfirmed és opensAt kötelező. A dátum nélküli ismétlődés belső review. Elrejtés: határidő +48 óra, archivált adat megtartásával. stages: meghívásos későbbi szakaszok, nem új jelentkezési határidők. Dátum-only értékeknél a helyi nap vége technikai határ, nem hivatalos óra-perc.",
   "tags": {
     "ro": {
@@ -1472,6 +1472,187 @@
         "https://www.creativeeuropeireland.eu/funding-opportunities/call/creative-innovation-lab"
       ],
       "verificationNote": "§§2,4,6,10. Deadline interpreted as 17:00 Brussels local time, as specified by call timetable and official Desk (16:00 Irish time); April daylight saving applies."
+    },
+    {
+      "id": "mittelyoung-2027",
+      "status": "open",
+      "publication": "verified",
+      "openingConfirmed": true,
+      "opensAt": "2026-12-15",
+      "timeZone": "Europe/Rome",
+      "deadlines": [
+        "2027-02-02T15:00:00+01:00"
+      ],
+      "langs": [
+        "hu",
+        "ro",
+        "en"
+      ],
+      "tags": [
+        "performing",
+        "mobility"
+      ],
+      "url": "https://www.mittelfest.org/en/mittelyoung/",
+      "title": {
+        "hu": "Mittelyoung 2027 – Landscapes: fiatal előadó-művészeti társulatok",
+        "ro": "Mittelyoung 2027 – Landscapes: companii tinere de artele spectacolului",
+        "en": "Mittelyoung 2027 – Landscapes: young performing arts companies"
+      },
+      "funder": {
+        "hu": "Associazione Mittelfest (Olaszország)",
+        "ro": "Associazione Mittelfest (Italia)",
+        "en": "Associazione Mittelfest (Italy)"
+      },
+      "who": {
+        "hu": "Romániában székhellyel rendelkező színházi, tánc-, zenei és cirkuszi társulatok/kollektívák önálló pályázóként; partner nem kötelező. Legfeljebb 6 művész, a beadáskor 18–30 évesek (31. születésnap előtt); a rendezés/koreográfia/zenei rendezés korhatára külön is alkalmazandó. Technikusokra nincs korhatár. Friuli Venezia Giuliában még be nem mutatott, gyorsan felépíthető produkció. Május 13–16., Cividale del Friuli: legfeljebb 4000 EUR, az adókkal, járulékokkal, oda-vissza utazással és szállással együtt. Kötelező önrészarányt nem közölnek. Egy társulat egy produkcióval jelentkezhet; angol szakmai anyag szükséges. A májusi kiválasztottak közül három produkció július 16–25-én további fellépést kaphat, külön nyílt jelentkezés nélkül.",
+        "ro": "Companii și colective de teatru, dans, muzică sau circ cu sediul în România pot aplica direct, fără partener obligatoriu. Maximum 6 artiști, cu vârste de 18–30 de ani la depunere (înainte de împlinirea a 31 de ani); limita se aplică separat regiei/coregrafiei/conducerii muzicale. Fără limită de vârstă pentru tehnicieni. Producția trebuie să fie neprezentată în Friuli Venezia Giulia și rapid de montat/demontat. Spectacole la Cividale del Friuli, 13–16 mai: maximum 4000 EUR, incluzând taxele, contribuțiile, transportul dus-întors și cazarea. Nu se precizează o cotă obligatorie de cofinanțare. O producție per companie, documentație artistică în engleză. Trei dintre producțiile selectate în mai pot primi un spectacol suplimentar între 16–25 iulie, fără un nou apel deschis.",
+        "en": "Romania-based theatre, dance, music and circus companies/collectives may apply directly, with no compulsory partner. Maximum 6 artists aged 18–30 at submission (before their 31st birthday); the age rule also applies separately to direction/choreography/musical direction. Technicians have no age limit. Productions must be unperformed in Friuli Venezia Giulia and quick to set up/dismantle. Cividale del Friuli performances, 13–16 May: up to EUR 4000 including taxes, social charges, return travel and accommodation. No compulsory co-financing rate is specified. One production per company; artistic documentation in English. Three of the May selections may receive an additional performance on 16–25 July, without a new open application."
+      },
+      "lastVerifiedAt": "2027-01-01T00:48:00Z",
+      "verificationSources": [
+        "https://www.mittelfest.org/en/mittelyoung/",
+        "https://www.mittelfest.org/wp-content/uploads/2026/12/Open-Call_MY2027-ENG.pdf",
+        "https://www.mittelfest.org/wp-content/uploads/2026/11/FAQ_MY_ENG.pdf"
+      ]
+    },
+    {
+      "id": "zmina-resilience-showcasing-3",
+      "status": "open",
+      "publication": "verified",
+      "openingConfirmed": true,
+      "opensAt": "2026-12-15",
+      "timeZone": "Europe/Kyiv",
+      "deadlines": [
+        "2027-03-15T23:59:00+02:00"
+      ],
+      "langs": [
+        "hu",
+        "ro",
+        "en"
+      ],
+      "tags": [
+        "eu",
+        "international",
+        "performing"
+      ],
+      "url": "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-3",
+      "title": {
+        "hu": "ZMINA:Resilience – ukrán közös alkotások nemzetközi turnéja, 3. kör",
+        "ro": "ZMINA:Resilience – turnee internaționale pentru creații comune cu parteneri ucraineni, runda 3",
+        "en": "ZMINA:Resilience – international showcasing of Ukrainian co-creations, Round 3"
+      },
+      "funder": {
+        "hu": "IZOLYATSIA, Malý Berlín és Trans Europe Halles",
+        "ro": "IZOLYATSIA, Malý Berlín și Trans Europe Halles",
+        "en": "IZOLYATSIA, Malý Berlín and Trans Europe Halles"
+      },
+      "who": {
+        "hu": "Romániai kulturális jogi személy vezetőként vagy partnerként, legalább két ország két szervezetével, köztük ukrán kormányzati ellenőrzésű területen bejegyzett partnerrel. Már kész vagy végső fejlesztési szakaszú közös alkotások turnéja; audiovizuális projekt kizárt. Legfeljebb 50 000 EUR, maximum 90%, legalább 10% pénzbeli önrész. Minimum 6 nyilvános bemutató: 3 Ukrajnában, 3 más jogosult országban. Egyik partner bejegyzett vagy tényleges székhelytelepülésén sem rendezhető; csak az ukrajnai bemutatók lehetnek online/hibrid formában. Angol beadás; szerződéskötés után legfeljebb 7 hónap. A FAQ szerint orosz/belarusz kapcsolatok kizárók; évi összes ZMINA-támogatás legfeljebb 60 000 EUR. Ukrajnai biztonsági terv kötelező; uniós kettős finanszírozás tilos.",
+        "ro": "O entitate juridică culturală din România poate fi lider sau partener, cu minimum două organizații din două țări, inclusiv un partener înregistrat pe teritoriul controlat de guvernul ucrainean. Turnee pentru creații comune existente sau în etapa finală de dezvoltare; proiectele audiovizuale sunt excluse. Maximum 50 000 EUR, cel mult 90%, minimum 10% contribuție proprie în bani. Cel puțin 6 prezentări publice: 3 în Ucraina și 3 în alte țări eligibile. Sunt excluse localitățile sediilor legale sau efective ale tuturor partenerilor; doar prezentările din Ucraina pot fi online/hibride. Depunere în engleză; maximum 7 luni după contractare. FAQ exclude legăturile cu Rusia/Belarus; plafon anual cumulat ZMINA: 60 000 EUR. Plan de securitate pentru Ucraina obligatoriu; dubla finanțare UE interzisă.",
+        "en": "Romanian cultural legal entities may lead or partner with at least two organisations from two countries, including a partner registered in Ukrainian government-controlled territory. Touring existing or final-stage co-creations; audiovisual projects excluded. Up to EUR 50 000, maximum 90%, with at least 10% cash co-financing. Minimum 6 public presentations: 3 in Ukraine and 3 in other eligible countries. None may take place in any partner’s legal or actual home town; online/hybrid presentations are allowed only in Ukraine. Apply in English; up to 7 months after contracting. FAQ excludes Russian/Belarusian connections; combined annual ZMINA support is capped at EUR 60 000. Ukrainian security planning is mandatory; EU double funding is prohibited."
+      },
+      "lastVerifiedAt": "2027-01-01T00:48:00Z",
+      "verificationSources": [
+        "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-3",
+        "https://zmina.eu/en/calls/",
+        "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-3"
+      ]
+    },
+    {
+      "id": "zmina-resilience-showcasing-4",
+      "status": "expected",
+      "publication": "verified",
+      "openingConfirmed": true,
+      "opensAt": "2027-03-16",
+      "timeZone": "Europe/Kyiv",
+      "deadlines": [
+        "2027-06-14T23:59:00+03:00"
+      ],
+      "langs": [
+        "hu",
+        "ro",
+        "en"
+      ],
+      "tags": [
+        "eu",
+        "international",
+        "performing"
+      ],
+      "url": "https://zmina.eu/en/calls/zmina-resilience-showcasing-4",
+      "title": {
+        "hu": "ZMINA:Resilience – ukrán közös alkotások nemzetközi turnéja, 4. kör",
+        "ro": "ZMINA:Resilience – turnee internaționale pentru creații comune cu parteneri ucraineni, runda 4",
+        "en": "ZMINA:Resilience – international showcasing of Ukrainian co-creations, Round 4"
+      },
+      "funder": {
+        "hu": "IZOLYATSIA, Malý Berlín és Trans Europe Halles",
+        "ro": "IZOLYATSIA, Malý Berlín și Trans Europe Halles",
+        "en": "IZOLYATSIA, Malý Berlín and Trans Europe Halles"
+      },
+      "who": {
+        "hu": "Romániai kulturális jogi személy vezetőként vagy partnerként, legalább két ország két szervezetével, köztük ukrán kormányzati ellenőrzésű területen bejegyzett partnerrel. Már kész vagy végső fejlesztési szakaszú közös alkotások turnéja; audiovizuális projekt kizárt. Legfeljebb 50 000 EUR, maximum 90%, legalább 10% pénzbeli önrész. Minimum 6 nyilvános bemutató: 3 Ukrajnában, 3 más jogosult országban. Egyik partner bejegyzett vagy tényleges székhelytelepülésén sem rendezhető; csak az ukrajnai bemutatók lehetnek online/hibrid formában. Angol beadás; szerződéskötés után legfeljebb 7 hónap. A FAQ szerint orosz/belarusz kapcsolatok kizárók; évi összes ZMINA-támogatás legfeljebb 60 000 EUR. Ukrajnai biztonsági terv kötelező; uniós kettős finanszírozás tilos.",
+        "ro": "O entitate juridică culturală din România poate fi lider sau partener, cu minimum două organizații din două țări, inclusiv un partener înregistrat pe teritoriul controlat de guvernul ucrainean. Turnee pentru creații comune existente sau în etapa finală de dezvoltare; proiectele audiovizuale sunt excluse. Maximum 50 000 EUR, cel mult 90%, minimum 10% contribuție proprie în bani. Cel puțin 6 prezentări publice: 3 în Ucraina și 3 în alte țări eligibile. Sunt excluse localitățile sediilor legale sau efective ale tuturor partenerilor; doar prezentările din Ucraina pot fi online/hibride. Depunere în engleză; maximum 7 luni după contractare. FAQ exclude legăturile cu Rusia/Belarus; plafon anual cumulat ZMINA: 60 000 EUR. Plan de securitate pentru Ucraina obligatoriu; dubla finanțare UE interzisă.",
+        "en": "Romanian cultural legal entities may lead or partner with at least two organisations from two countries, including a partner registered in Ukrainian government-controlled territory. Touring existing or final-stage co-creations; audiovisual projects excluded. Up to EUR 50 000, maximum 90%, with at least 10% cash co-financing. Minimum 6 public presentations: 3 in Ukraine and 3 in other eligible countries. None may take place in any partner’s legal or actual home town; online/hybrid presentations are allowed only in Ukraine. Apply in English; up to 7 months after contracting. FAQ excludes Russian/Belarusian connections; combined annual ZMINA support is capped at EUR 60 000. Ukrainian security planning is mandatory; EU double funding is prohibited."
+      },
+      "lastVerifiedAt": "2027-01-01T00:48:00Z",
+      "verificationSources": [
+        "https://zmina.eu/en/calls/zmina-resilience-showcasing-4",
+        "https://zmina.eu/en/calls/",
+        "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-3"
+      ],
+      "when": {
+        "hu": "Hivatalosan bejelentett megnyitás: 2027-03-16",
+        "ro": "Deschidere anunțată oficial: 2027-03-16",
+        "en": "Officially announced opening: 2027-03-16"
+      }
+    },
+    {
+      "id": "zmina-resilience-showcasing-5",
+      "status": "expected",
+      "publication": "verified",
+      "openingConfirmed": true,
+      "opensAt": "2027-06-15",
+      "timeZone": "Europe/Kyiv",
+      "deadlines": [
+        "2027-10-15T23:59:00+03:00"
+      ],
+      "langs": [
+        "hu",
+        "ro",
+        "en"
+      ],
+      "tags": [
+        "eu",
+        "international",
+        "performing"
+      ],
+      "url": "https://zmina.eu/en/calls/zmina-resilience-showcasing-5",
+      "title": {
+        "hu": "ZMINA:Resilience – ukrán közös alkotások nemzetközi turnéja, 5. kör",
+        "ro": "ZMINA:Resilience – turnee internaționale pentru creații comune cu parteneri ucraineni, runda 5",
+        "en": "ZMINA:Resilience – international showcasing of Ukrainian co-creations, Round 5"
+      },
+      "funder": {
+        "hu": "IZOLYATSIA, Malý Berlín és Trans Europe Halles",
+        "ro": "IZOLYATSIA, Malý Berlín și Trans Europe Halles",
+        "en": "IZOLYATSIA, Malý Berlín and Trans Europe Halles"
+      },
+      "who": {
+        "hu": "Romániai kulturális jogi személy vezetőként vagy partnerként, legalább két ország két szervezetével, köztük ukrán kormányzati ellenőrzésű területen bejegyzett partnerrel. Már kész vagy végső fejlesztési szakaszú közös alkotások turnéja; audiovizuális projekt kizárt. Legfeljebb 50 000 EUR, maximum 90%, legalább 10% pénzbeli önrész. Minimum 6 nyilvános bemutató: 3 Ukrajnában, 3 más jogosult országban. Egyik partner bejegyzett vagy tényleges székhelytelepülésén sem rendezhető; csak az ukrajnai bemutatók lehetnek online/hibrid formában. Angol beadás; szerződéskötés után legfeljebb 7 hónap. A FAQ szerint orosz/belarusz kapcsolatok kizárók; évi összes ZMINA-támogatás legfeljebb 60 000 EUR. Ukrajnai biztonsági terv kötelező; uniós kettős finanszírozás tilos.",
+        "ro": "O entitate juridică culturală din România poate fi lider sau partener, cu minimum două organizații din două țări, inclusiv un partener înregistrat pe teritoriul controlat de guvernul ucrainean. Turnee pentru creații comune existente sau în etapa finală de dezvoltare; proiectele audiovizuale sunt excluse. Maximum 50 000 EUR, cel mult 90%, minimum 10% contribuție proprie în bani. Cel puțin 6 prezentări publice: 3 în Ucraina și 3 în alte țări eligibile. Sunt excluse localitățile sediilor legale sau efective ale tuturor partenerilor; doar prezentările din Ucraina pot fi online/hibride. Depunere în engleză; maximum 7 luni după contractare. FAQ exclude legăturile cu Rusia/Belarus; plafon anual cumulat ZMINA: 60 000 EUR. Plan de securitate pentru Ucraina obligatoriu; dubla finanțare UE interzisă.",
+        "en": "Romanian cultural legal entities may lead or partner with at least two organisations from two countries, including a partner registered in Ukrainian government-controlled territory. Touring existing or final-stage co-creations; audiovisual projects excluded. Up to EUR 50 000, maximum 90%, with at least 10% cash co-financing. Minimum 6 public presentations: 3 in Ukraine and 3 in other eligible countries. None may take place in any partner’s legal or actual home town; online/hybrid presentations are allowed only in Ukraine. Apply in English; up to 7 months after contracting. FAQ excludes Russian/Belarusian connections; combined annual ZMINA support is capped at EUR 60 000. Ukrainian security planning is mandatory; EU double funding is prohibited."
+      },
+      "lastVerifiedAt": "2027-01-01T00:48:00Z",
+      "verificationSources": [
+        "https://zmina.eu/en/calls/zmina-resilience-showcasing-5",
+        "https://zmina.eu/en/calls/",
+        "https://platform.izolyatsia.org/en/contest/zmina-resilience-showcasing-3"
+      ],
+      "when": {
+        "hu": "Hivatalosan bejelentett megnyitás: 2027-06-15",
+        "ro": "Deschidere anunțată oficial: 2027-06-15",
+        "en": "Officially announced opening: 2027-06-15"
+      }
     }
   ]
 }
