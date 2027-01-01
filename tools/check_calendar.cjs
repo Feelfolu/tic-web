@@ -57,3 +57,25 @@ for(const lang of ['hu','ro','en']) {
  console.log(lang, items.length, 'visible;', items.filter(x=>x.st.kind==='open').slice(0,3).map(x=>x.call.id).join(', '));
 }
 console.log('Calendar boundary, language, archive and stage checks passed.');
+
+// Date-only openings must not invent a clock time; timed deadlines retain it.
+const dateOpening={...base,status:'expected',openingConfirmed:true,opensAt:'2027-03-16',timeZone:'Europe/Kyiv',deadlines:['2027-06-14T23:59:00+03:00']};
+for(const lang of ['hu','ro','en']) {
+ const before=c.card({call:dateOpening,st:c.state(dateOpening,at('2027-01-01'))},lang,{tags:{}});
+ assert.ok(!before.includes('00:00'));
+ const after=c.card({call:dateOpening,st:c.state(dateOpening,at('2027-03-17'))},lang,{tags:{}});
+ assert.ok(after.includes('23:59'));
+}
+for(const call of data.calls.filter(x=>/^(mittelyoung|zmina-resilience-showcasing)/.test(x.id))) {
+ const end=Date.parse(call.deadlines[0]);
+ assert.equal(c.state(call,new Date(end-1)).kind,'open');
+ assert.equal(c.state(call,new Date(end)).kind,'closed');
+ assert.equal(c.state(call,new Date(end+48*3600000)),null);
+ if(call.status==='expected') {
+  const start=+c.dateValue(call.opensAt,call.timeZone,false);
+  assert.equal(c.state(call,new Date(start-1)).kind,'expected');
+  assert.equal(c.state(call,new Date(start)).kind,'open');
+ }
+}
+for(const lang of ['hu','ro','en']) console.log('January 1',lang,c.visibleCalls(data,lang,at('2027-01-01T00:50:00Z')).length);
+console.log('New call and date-only opening checks passed.');
